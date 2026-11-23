@@ -57,7 +57,7 @@
           "body": [
             "Supabase (hosting, database, login and file storage), in the EU (Ireland). They act as our processor under a data processing agreement.",
             "Anthropic (AI features \"Describe it\" search and \"Know your car\"), only after you agree in the app. We send only what the feature needs: your search text and rough location, or your car's make, model, year, engine and tune stage. Not your name or email. Anthropic is in the United States; transfers are covered by the EU Standard Contractual Clauses.",
-            "Map and routing services: Apple Maps shows the map; search suggestions and routes are calculated by OpenStreetMap-based services (Photon by komoot, Valhalla by FOSSGIS and OSRM). They receive your search text and route start and end points, not your account details. Road closures come from NDW (Dutch road authority open data); national fuel prices from CBS.",
+            "Map and routing services: Apple Maps shows the map. Search suggestions and routes are calculated by Stadia Maps (a company in the United States) on its servers in the EU. The app asks our server, and our server asks Stadia Maps, so Stadia Maps receives your search text and the start and end points of a route, but not your account details or your IP address. If Stadia Maps can't be reached, the app falls back to free OpenStreetMap services (Photon by komoot, Valhalla by FOSSGIS and OSRM), which then receive the same search text or route points directly from your phone. To stop misuse, our server counts how often you search and plan routes (by your account, or a one-way code made from your IP address if you're not signed in) and deletes these counts after 2 days. Road closures come from NDW (Dutch road authority open data); national fuel prices from CBS.",
             "RDW (the Dutch vehicle authority) when you look up a number plate: the plate is sent to RDW's public open data service.",
             "Resend (email delivery) sends our account emails, such as confirming your email address and resetting your password, from noreply@notstock.app. It receives your email address and the email it delivers. Sending runs in the EU (Ireland); Resend is a company in the United States, so transfers are covered by the EU Standard Contractual Clauses.",
             "Apple and Google deliver notifications we schedule on your phone. If you choose \"Sign in with Apple\" or \"Continue with Google\", Apple or Google confirms who you are to us; their own privacy policies apply to what you do in their sign-in screen.",
@@ -440,7 +440,7 @@
           "heading": "Map data",
           "body": [
             "Fixed camera locations, search suggestions and routes: © OpenStreetMap contributors, available under the Open Database License (ODbL), openstreetmap.org/copyright.",
-            "Search by komoot Photon; routing by Valhalla (FOSSGIS) and OSRM. Maps by Apple. Fuel stations: © OpenStreetMap contributors.",
+            "Search and routing by Stadia Maps (© Stadia Maps, © OpenMapTiles, © OpenStreetMap contributors), with Photon by komoot, Valhalla (FOSSGIS) and OSRM as backups. Maps by Apple. Fuel stations: © OpenStreetMap contributors.",
             "Road closures: NDW open data (opendata.ndw.nu). National average fuel prices: CBS, Statistics Netherlands (CC BY 4.0).",
             "Vehicle data: RDW open data (opendata.rdw.nl)."
           ]
