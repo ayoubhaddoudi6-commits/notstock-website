@@ -10,7 +10,7 @@
     "website": "https://notstock.app",
     "country": "the Netherlands"
   },
-  "updated": "10 November 2026",
+  "updated": "23 November 2026",
   "version": "2026-11-02.1",
   "docs": [
     {
@@ -23,7 +23,7 @@
           "body": [
             "Not Stock (previously called GoFast) is run by Ayoub Haddoudi, trading as Plata services, Sint Petrusstraat 33, 6136 XM Sittard, the Netherlands (KvK 97239895). Email: support@notstock.app. We are the \"controller\" of your personal data under the EU General Data Protection Regulation (GDPR).",
             "Questions or requests about your data: privacy@notstock.app. We answer within one month.",
-            "Last updated: 10 November 2026."
+            "Last updated: 23 November 2026."
           ]
         },
         {
@@ -59,6 +59,7 @@
             "Anthropic (AI features \"Describe it\" search and \"Know your car\"), only after you agree in the app. We send only what the feature needs: your search text and rough location, or your car's make, model, year, engine and tune stage. Not your name or email. Anthropic is in the United States; transfers are covered by the EU Standard Contractual Clauses.",
             "Map and routing services: Apple Maps shows the map; search suggestions and routes are calculated by OpenStreetMap-based services (Photon by komoot, Valhalla by FOSSGIS and OSRM). They receive your search text and route start and end points, not your account details. Road closures come from NDW (Dutch road authority open data); national fuel prices from CBS.",
             "RDW (the Dutch vehicle authority) when you look up a number plate: the plate is sent to RDW's public open data service.",
+            "Resend (email delivery) sends our account emails, such as confirming your email address and resetting your password, from noreply@notstock.app. It receives your email address and the email it delivers. Sending runs in the EU (Ireland); Resend is a company in the United States, so transfers are covered by the EU Standard Contractual Clauses.",
             "Apple and Google deliver notifications we schedule on your phone. If you choose \"Sign in with Apple\" or \"Continue with Google\", Apple or Google confirms who you are to us; their own privacy policies apply to what you do in their sign-in screen.",
             "Payments for Not Stock Pro are handled by Apple (App Store). We never see your card or bank details. To know whether you have Pro, we use RevenueCat (USA): it receives your random Not Stock account ID, your purchase history (product, dates, price, country), and basic device and app information. Transfers to the USA are covered by the EU Standard Contractual Clauses. Legal basis: the contract (your subscription) and our legal duty to keep financial records.",
             "We never sell personal data. We only share it when the law requires us to (for example a court order)."
@@ -139,7 +140,7 @@
           "heading": "About these terms",
           "body": [
             "These terms are an agreement between you and Ayoub Haddoudi, trading as Plata services, who runs the Not Stock app (previously called GoFast). By creating an account you accept them. Dutch law applies; the courts of the Netherlands have jurisdiction, but if you are a consumer you keep the protection of the law where you live.",
-            "Last updated: 10 November 2026."
+            "Last updated: 23 November 2026."
           ]
         },
         {
