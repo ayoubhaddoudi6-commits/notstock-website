@@ -10,7 +10,7 @@
     "website": "https://notstock.app",
     "country": "the Netherlands"
   },
-  "updated": "23 November 2026",
+  "updated": "28 November 2026",
   "version": "2026-11-02.1",
   "docs": [
     {
@@ -23,7 +23,7 @@
           "body": [
             "Not Stock (previously called GoFast) is run by Ayoub Haddoudi, trading as Plata services, Sint Petrusstraat 33, 6136 XM Sittard, the Netherlands (KvK 97239895). Email: support@notstock.app. We are the \"controller\" of your personal data under the EU General Data Protection Regulation (GDPR).",
             "Questions or requests about your data: privacy@notstock.app. We answer within one month.",
-            "Last updated: 23 November 2026."
+            "Last updated: 28 November 2026."
           ]
         },
         {
@@ -40,7 +40,7 @@
             "Account: your email address and password (the password is stored encrypted by our hosting provider; we can't see it). If you sign in with Apple or Google instead, we receive from them only your name, your email address (with Apple you can choose to hide it: we then get a private relay address that forwards to you) and a random account ID; we never get your Apple or Google password, and we don't get your contacts or other data. Needed to give you an account (contract).",
             "Profile (optional): display name, photo, city, your build, bio, Instagram / TikTok / YouTube handles, account type and privacy choices. Used to show your profile to the people you allow (contract).",
             "Drive mode (background location): after you open Not Stock it stays ready in the background for up to 15 minutes, and while you drive it keeps using your location in the background to warn you, also when another app is open or the screen is locked. It stops 15 minutes after you park or when you switch it off. With Pro auto-start (optional, needs \"Always\" location access) Not Stock also starts by itself when the phone moves faster than 15 km/h, and between drives it only remembers a 200 m area around where you stopped, on your phone, to wake up when you leave. This location use happens on your phone: it is not sent to or stored by Not Stock, except to download the reports and cameras around you (we receive the area you ask for, not who you are). You can switch it off in Menu → Drive mode or in your phone's settings. Legal basis: your consent.",
-            "Location: used on your phone for the map, navigation and warnings. It is only sent to us when you: report something (the report's location), write in Game chat (rounded to about 1 km), turn on \"Show me on the map\" (your position, rounded to about 100 m, kept for 1 day), share your live location in a drive session (only with that session), or list a car for sale (the city or a rough area). Your parking spot stays on your phone. Legal basis: your consent (phone permission and these switches) and the contract.",
+            "Location: used on your phone for the map, navigation and warnings. It is only sent to us when you: report something (the report's location), write in Game chat (rounded to about 1 km), turn on \"Show me on the map\" (your position: your friends see it exactly, other drivers rounded to about 30 m; kept for 1 day), join someone's drive or let someone join yours (see \"Riding together\"), share your live location in a drive session (only with that session), or list a car for sale (the city or a rough area). Your parking spot stays on your phone. Legal basis: your consent (phone permission and these switches) and the contract.",
             "Your content: posts, photos, comments, likes, chat messages, voice messages, hazard reports and votes, cars in your garage (including the number plate, mods and service history), listings and offers, community posts and car meets. Used to provide those features (contract).",
             "Private chats: the messages you send and receive (text or a location you choose to share), when they were sent and opened, who saved them, your chat settings (who may message you, friend requests on or off) and your friends list. Used to deliver your chats (contract). We don't read your chats. A moderator only sees a message when someone reports it: the report contains a copy of that one message (legitimate interest: safety).",
             "Saved: the posts, cars for sale, community posts and car meets you save, when you saved them, and for cars the price at that moment (to show price changes). Only you can see your saves; the person who posted it is never told who saved it. Used to provide the feature (contract).",
@@ -72,6 +72,8 @@
             "Your garage has its own setting: everyone who can see your profile, friends only, or only you. Single cars can also be hidden. A car you put up for sale is visible in its listing to everyone, because that's what a listing is for.",
             "Search: other drivers can find public and private accounts by @username or name (a private account only shows its small card). Anonymous accounts never appear in search.",
             "Menu → Privacy & safety shows a table of exactly what others and your friends can see with your current settings.",
+            "On the map: with \"Show me on the map\" on, your car appears while Not Stock is open. Public: everyone near you sees it, rounded to about 30 m. Friends (also with a Private profile): your accepted friends see your exact position. Anonymous: nobody sees you on the map.",
+            "Riding together: someone in your car can join your drive (and you can join someone else's). Other drivers then see one dot for the car with the number of people in it; tapping it shows each person only as far as their own privacy setting allows (otherwise \"Anonymous driver\"). To join, both phones must be within about 150 m of each other; we compare your exact positions for that and don't show them to anyone. Friends join at once, anyone else only after the driver says yes. You can switch this off with \"Let passengers join my drive\". Who rode with whom is kept for 2 days after the drive.",
             "Online status: your accepted friends can see when you're online or driving (a red dot, or 🚗) and when you were last active, up to 7 days back. Strangers never see it. Switch it off with \"Show my friends when I'm online\". We only keep the time you were last active and whether you're driving, overwritten each minute, and delete it with your account.",
             "Hazard reports never show who made them.",
             "Party chat is visible to the members of that session. Game chat is visible to drivers in the area for 2 days.",
@@ -88,7 +90,7 @@
           "heading": "How long we keep it",
           "body": [
             "Private chat messages: deleted 24 hours after they are sent (removed within the following hour), unless you or the other person saved them; saved messages stay until both of you unsave them, either of you clears the chat for yourself, or an account is deleted. A reported message is kept until the report is handled (max 1 year). Shared fuel prices: 90 days.",
-            "Your position on the map: 1 day. Game chat: 2 days. Voice messages: 7 days. Hazard reports: until they expire plus 7 days. Party chat and session pins: 30 days. The private link between you and a hazard report (used only to stop spam, never shown): 30 days. Content reports that have been handled: 1 year.",
+            "Your position on the map: 1 day. Who rode together in a car: 2 days. Game chat: 2 days. Voice messages: 7 days. Hazard reports: until they expire plus 7 days. Party chat and session pins: 30 days. The private link between you and a hazard report (used only to stop spam, never shown): 30 days. Content reports that have been handled: 1 year.",
             "Your profile, garage, posts, listings and other content: until you delete them or your account.",
             "Saved items: until you remove them or delete your account. If the original is deleted or made private, it no longer shows in your Saved.",
             "Blue-check requests (username, stated followers, code, result): as long as your account exists, so we can see who was verified and why.",
@@ -140,7 +142,7 @@
           "heading": "About these terms",
           "body": [
             "These terms are an agreement between you and Ayoub Haddoudi, trading as Plata services, who runs the Not Stock app (previously called GoFast). By creating an account you accept them. Dutch law applies; the courts of the Netherlands have jurisdiction, but if you are a consumer you keep the protection of the law where you live.",
-            "Last updated: 23 November 2026."
+            "Last updated: 28 November 2026."
           ]
         },
         {
@@ -356,6 +358,7 @@
             "No illegal content or activity: no street-racing invitations, no stolen cars or parts, no scams, no fake listings.",
             "No filming or posting other people's number plates or faces to shame or expose them. No sharing someone else's private information.",
             "No spam or misleading reports. False hazard or police reports put people at risk. Fuel prices must be what's really on the pump.",
+            "Only join a drive when you're really in that car, and don't keep asking someone who said no.",
             "Private chats: no unwanted messages after someone ignores or blocks you, no pressuring people, no sexual messages or requests for photos, no scams or \"too good to be true\" deals. Respect \"friends only\" and \"chat off\".",
             "Respect copyright: only post photos and videos you made or have permission to use. Saving someone's post is fine; re-posting their photos as your own is not."
           ]
