@@ -13,9 +13,9 @@
     "addressNl": "Sint Petrusstraat 33, 6136 XM Sittard, Nederland",
     "countryNl": "Nederland"
   },
-  "updated": "28 November 2026",
-  "updated_nl": "28 november 2026",
-  "version": "2026-11-02.1",
+  "updated": "5 December 2026",
+  "updated_nl": "5 december 2026",
+  "version": "2026-12-05.1",
   "docs": [
     {
       "key": "privacy",
@@ -27,7 +27,7 @@
           "body": [
             "Not Stock (previously called GoFast) is run by Ayoub Haddoudi, trading as Plata services, Sint Petrusstraat 33, 6136 XM Sittard, the Netherlands (KvK 97239895). Email: support@notstock.app. We are the \"controller\" of your personal data under the EU General Data Protection Regulation (GDPR).",
             "Questions or requests about your data: privacy@notstock.app. We answer within one month.",
-            "Last updated: 28 November 2026."
+            "Last updated: 5 December 2026."
           ]
         },
         {
@@ -146,7 +146,7 @@
           "heading": "About these terms",
           "body": [
             "These terms are an agreement between you and Ayoub Haddoudi, trading as Plata services, who runs the Not Stock app (previously called GoFast). By creating an account you accept them. Dutch law applies; the courts of the Netherlands have jurisdiction, but if you are a consumer you keep the protection of the law where you live.",
-            "Last updated: 28 November 2026."
+            "Last updated: 5 December 2026."
           ]
         },
         {
@@ -154,7 +154,7 @@
           "body": [
             "You are always responsible for how you drive. Keep your eyes on the road, follow traffic rules and speed limits, and do not hold or operate your phone while driving (in the Netherlands this is illegal; use a phone holder and voice features, or let a passenger operate the app).",
             "Warnings, routes, speed limits and camera locations come from users and open data and can be wrong, late or missing. Never rely on them instead of your own eyes and the road signs.",
-            "Speed camera warnings are not allowed everywhere. Not Stock switches them off automatically where we know they are banned (for example Germany and Switzerland), but you are responsible for following local law.",
+            "Speed camera warnings are not allowed everywhere. Where the law bans the warnings themselves (for example Switzerland), Not Stock switches them off automatically; in France it only shows \"danger zones\". In Germany apps may show them, but drivers may not use them while driving (also not from a passenger's phone): Not Stock tells you when you drive into Germany and keeps warning unless you switch \"Camera warnings in Germany\" off in Sound & voice. Whether you use camera warnings is your own decision and responsibility: you have to follow the law where you drive, and any fine is yours.",
             "Not Stock is not for racing or for avoiding the police. Don't use it for anything illegal.",
             "Not Stock does not support, encourage or reward speeding, street racing, stunts or any other dangerous driving. Speed and camera warnings exist to help you keep to the limit. The performance meter is only for closed tracks and private ground with permission; you confirm this before a run is saved or shared, and runs on public roads are not allowed.",
             "Drive mode keeps warnings going in the background and (with Pro) can start by itself. It depends on your phone: iOS or Android can pause or stop apps in the background (for example with low battery or Low Power Mode), so a warning can be missed. Never rely on Not Stock alone: always watch the road and the signs. Drive mode uses GPS and battery like any navigation app.",
@@ -425,7 +425,8 @@
           "heading": "Speed camera warnings and the law",
           "body": [
             "Allowed in the Netherlands and Belgium, among others.",
-            "Not allowed while driving in Germany, Switzerland, Cyprus and North Macedonia. Not Stock switches camera warnings and camera markers off automatically when it detects you're in one of these countries.",
+            "Not allowed in Switzerland, Cyprus, North Macedonia and Turkey. Not Stock switches camera warnings and camera markers off automatically when it detects you're in one of these countries.",
+            "Germany: apps that show speed cameras are legal, but the driver may not use them while driving, also not when a passenger's phone does the warning. The fine is €75 and 1 point. When you drive into Germany, Not Stock tells you this and keeps warning; you can switch it off in Sound & voice → \"Camera warnings in Germany\". The choice, and any fine, are yours.",
             "France: exact camera locations may not be shown. Not Stock shows \"danger zone\" warnings there instead.",
             "Rules change. You are responsible for following the law where you drive."
           ]
@@ -472,7 +473,7 @@
           "body": [
             "Not Stock (eerder GoFast) wordt gerund door Ayoub Haddoudi, handelend onder de naam Plata services, Sint Petrusstraat 33, 6136 XM Sittard, Nederland (KvK 97239895). E-mail: support@notstock.app. Wij zijn de \"verwerkingsverantwoordelijke\" voor je persoonsgegevens volgens de Algemene verordening gegevensbescherming (AVG).",
             "Vragen of verzoeken over je gegevens: privacy@notstock.app. We antwoorden binnen een maand.",
-            "Laatst bijgewerkt: 28 november 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
+            "Laatst bijgewerkt: 5 december 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
           ]
         },
         {
@@ -591,7 +592,7 @@
           "heading": "Over deze voorwaarden",
           "body": [
             "Deze voorwaarden zijn een overeenkomst tussen jou en Ayoub Haddoudi, handelend onder de naam Plata services, die de Not Stock-app runt (eerder GoFast). Door een account te maken ga je ermee akkoord. Het Nederlands recht is van toepassing; de rechter in Nederland is bevoegd, maar als consument houd je de bescherming van het recht van het land waar je woont.",
-            "Laatst bijgewerkt: 28 november 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
+            "Laatst bijgewerkt: 5 december 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
           ]
         },
         {
@@ -599,7 +600,7 @@
           "body": [
             "Je bent altijd zelf verantwoordelijk voor hoe je rijdt. Houd je ogen op de weg, volg de verkeersregels en snelheidslimieten, en houd of bedien je telefoon niet tijdens het rijden (in Nederland is dat verboden; gebruik een telefoonhouder en spraakfuncties, of laat een passagier de app bedienen).",
             "Waarschuwingen, routes, snelheidslimieten en flitserlocaties komen van gebruikers en open data en kunnen fout, te laat of onvolledig zijn. Vertrouw er nooit op in plaats van je eigen ogen en de verkeersborden.",
-            "Flitserwaarschuwingen zijn niet overal toegestaan. Not Stock zet ze automatisch uit waar we weten dat ze verboden zijn (bijvoorbeeld in Duitsland en Zwitserland), maar je bent zelf verantwoordelijk voor het volgen van de lokale wet.",
+            "Flitserwaarschuwingen zijn niet overal toegestaan. Waar de wet de waarschuwingen zelf verbiedt (bijvoorbeeld in Zwitserland), zet Not Stock ze automatisch uit; in Frankrijk toont hij alleen \"gevarenzones\". In Duitsland mogen apps ze tonen, maar bestuurders mogen ze tijdens het rijden niet gebruiken (ook niet via de telefoon van een passagier): Not Stock laat het je weten als je Duitsland binnenrijdt en blijft waarschuwen, tenzij je \"Flitserwaarschuwingen in Duitsland\" uitzet bij Geluid en stem. Of je flitserwaarschuwingen gebruikt, is je eigen beslissing en verantwoordelijkheid: je moet je houden aan de wet waar je rijdt, en een eventuele boete is voor jou.",
             "Not Stock is niet bedoeld om te racen of de politie te ontlopen. Gebruik het niet voor iets illegaals.",
             "Not Stock steunt, stimuleert of beloont geen te hard rijden, straatraces, stunts of ander gevaarlijk rijgedrag. Snelheids- en flitserwaarschuwingen zijn er om je te helpen binnen de limiet te blijven. De prestatiemeter is alleen voor afgesloten circuits en privéterrein met toestemming; dat bevestig je voordat een run wordt opgeslagen of gedeeld, en runs op de openbare weg zijn niet toegestaan.",
             "Rijmodus houdt waarschuwingen op de achtergrond aan en kan (met Pro) vanzelf starten. Dat hangt af van je telefoon: iOS of Android kan apps op de achtergrond pauzeren of stoppen (bijvoorbeeld bij een lege batterij of de energiebesparingsmodus), waardoor een waarschuwing gemist kan worden. Vertrouw nooit alleen op Not Stock: let altijd op de weg en de borden. Rijmodus gebruikt gps en batterij zoals elke navigatie-app.",
@@ -870,7 +871,8 @@
           "heading": "Flitserwaarschuwingen en de wet",
           "body": [
             "Toegestaan in onder meer Nederland en België.",
-            "Niet toegestaan tijdens het rijden in Duitsland, Zwitserland, Cyprus en Noord-Macedonië. Not Stock zet flitserwaarschuwingen en flitsermarkeringen automatisch uit als hij merkt dat je in een van deze landen bent.",
+            "Niet toegestaan in Zwitserland, Cyprus, Noord-Macedonië en Turkije. Not Stock zet flitserwaarschuwingen en flitsermarkeringen automatisch uit als hij merkt dat je in een van deze landen bent.",
+            "Duitsland: apps die flitsers tonen zijn legaal, maar de bestuurder mag ze tijdens het rijden niet gebruiken, ook niet als de telefoon van een passagier waarschuwt. De boete is € 75 en 1 punt. Als je Duitsland binnenrijdt, laat Not Stock je dit weten en blijft hij waarschuwen; je kunt het uitzetten bij Geluid en stem → \"Flitserwaarschuwingen in Duitsland\". De keuze, en een eventuele boete, zijn voor jou.",
             "Frankrijk: exacte flitserlocaties mogen niet worden getoond. Not Stock toont daar in plaats daarvan waarschuwingen voor \"gevarenzones\".",
             "Regels veranderen. Je bent zelf verantwoordelijk voor het volgen van de wet waar je rijdt."
           ]
