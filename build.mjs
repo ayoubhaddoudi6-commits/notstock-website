@@ -42,21 +42,23 @@ const icon = (k) =>
   `<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg></div>`;
 
 // ---------- Layout ----------
-function page({ path, title, description, body, nav }) {
+function page({ path, title, description, body, nav, lang = 'en', alternate }) {
   const depth = path.split('/').filter(Boolean).length;
   const r = depth ? '../'.repeat(depth) : './';
   const fullTitle = path === '/' ? title : `${title} · Not Stock`;
   const link = (href, label, key, cls = '') =>
     `<a href="${r}${href}"${cls ? ` class="${cls}"` : ''}${nav === key ? ' aria-current="page"' : ''}>${label}</a>`;
   const html = `<!doctype html>
-<html lang="en">
+<html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 <meta name="theme-color" content="#0a0b0d">
-<link rel="canonical" href="${ORIGIN}${path}">
+<link rel="canonical" href="${ORIGIN}${path}">${alternate ? `
+<link rel="alternate" hreflang="${lang}" href="${ORIGIN}${path}">
+<link rel="alternate" hreflang="${lang === 'nl' ? 'en' : 'nl'}" href="${ORIGIN}${alternate}">` : ''}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Not Stock">
 <meta property="og:title" content="${esc(fullTitle)}">
@@ -355,10 +357,11 @@ for (const d of legal.docs) {
     nav: 'legal',
     title: d.title,
     description: d.summary,
+    alternate: legal.docs_nl ? `/nl/${slug}/` : undefined,
     body: `
 <div class="page"><div class="wrap">
   <h1>${esc(d.title)}</h1>
-  <p class="meta">Last updated: ${esc(legal.updated)} · The same text you find in the app under Profile → Menu → Legal.</p>
+  <p class="meta">Last updated: ${esc(legal.updated)} · The same text you find in the app under Profile → Menu → Legal.${legal.docs_nl ? ` · <a href="../nl/${slug}/" hreflang="nl" lang="nl">Nederlands</a>` : ''}</p>
   <p class="summary">${esc(d.summary)}</p>
   ${toc}
   ${d.sections
@@ -379,13 +382,59 @@ page({
   body: `
 <div class="page"><div class="wrap">
   <h1>Legal</h1>
-  <p class="meta">Written in plain language. The same texts are in the app under Profile → Menu → Legal.</p>
+  <p class="meta">Written in plain language. The same texts are in the app under Profile → Menu → Legal.${legal.docs_nl ? ` · <a href="../nl/legal/" hreflang="nl" lang="nl">Nederlands</a>` : ''}</p>
   <div class="legal-index">
     ${legal.docs.map((d) => `<a href="../${SLUG[d.key] ?? d.key}/"><b>${esc(d.title)}</b><span>${esc(d.summary)}</span></a>`).join('\n    ')}
     <a href="../contact/"><b>Contact & imprint</b><span>Who runs Not Stock and how to reach us.</span></a>
   </div>
 </div></div>`,
 });
+
+// Dutch legal pages (the same texts as the app in Dutch): /nl/privacy/, /nl/terms/, …
+const DOCS_NL = legal.docs_nl ?? [];
+for (const d of DOCS_NL) {
+  const slug = SLUG[d.key] ?? d.key;
+  const toc = d.sections.length > 3 ? `<ul class="toc">${d.sections.map((s) => `<li><a href="#${slugify(s.heading)}">${esc(s.heading)}</a></li>`).join('')}</ul>` : '';
+  page({
+    path: `/nl/${slug}/`,
+    nav: 'legal',
+    lang: 'nl',
+    alternate: `/${slug}/`,
+    title: d.title,
+    description: d.summary,
+    body: `
+<div class="page"><div class="wrap">
+  <h1>${esc(d.title)}</h1>
+  <p class="meta">Laatst bijgewerkt: ${esc(legal.updated_nl ?? legal.updated)} · Dezelfde tekst staat in de app onder Profiel → Menu → Juridisch. · <a href="../../${slug}/" hreflang="en" lang="en">English</a></p>
+  <p class="summary">${esc(d.summary)}</p>
+  ${toc}
+  ${d.sections
+    .map(
+      (s) => `<h2 id="${slugify(s.heading)}">${esc(s.heading)}</h2>
+  ${s.body.length > 1 ? `<ul>${s.body.map((p) => `<li>${linkify(p)}</li>`).join('')}</ul>` : `<p>${linkify(s.body[0] ?? '')}</p>`}`,
+    )
+    .join('\n  ')}
+</div></div>`,
+  });
+}
+if (DOCS_NL.length)
+  page({
+    path: '/nl/legal/',
+    nav: 'legal',
+    lang: 'nl',
+    alternate: '/legal/',
+    title: 'Juridisch',
+    description: 'Privacybeleid, Gebruiksvoorwaarden, Abonnementsvoorwaarden, Communityrichtlijnen en meer.',
+    body: `
+<div class="page"><div class="wrap">
+  <h1>Juridisch</h1>
+  <p class="meta">In gewone taal geschreven. Dezelfde teksten staan in de app onder Profiel → Menu → Juridisch. · <a href="../../legal/" hreflang="en" lang="en">English</a></p>
+  <div class="legal-index">
+    ${DOCS_NL.map((d) => `<a href="../${SLUG[d.key] ?? d.key}/"><b>${esc(d.title)}</b><span>${esc(d.summary)}</span></a>`).join('\n    ')}
+    <a href="../../contact/" hreflang="en"><b>Contact en colofon</b><span>Wie Not Stock runt en hoe je ons bereikt (Engels).</span></a>
+  </div>
+</div></div>`,
+  });
 
 // ---------- Static files ----------
 cpSync(join(here, 'assets'), join(OUT, 'assets'), { recursive: true });
@@ -399,7 +448,7 @@ const notFound = page({
 // 404 is served from any depth, so it needs absolute links.
 writeFileSync(join(OUT, '404.html'), notFound.replace(/(href|src)="\.\.\/(?!\.)/g, '$1="/'));
 rmSync(join(OUT, '404-tmp'), { recursive: true, force: true });
-const urls = ['/', '/support/', '/delete-account/', '/creators/', '/contact/', '/legal/', ...legal.docs.map((d) => `/${SLUG[d.key] ?? d.key}/`)];
+const urls = ['/', '/support/', '/delete-account/', '/creators/', '/contact/', '/legal/', ...legal.docs.map((d) => `/${SLUG[d.key] ?? d.key}/`), ...(DOCS_NL.length ? ['/nl/legal/', ...DOCS_NL.map((d) => `/nl/${SLUG[d.key] ?? d.key}/`)] : [])];
 writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${ORIGIN}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 if (process.env.CUSTOM_DOMAIN) writeFileSync(join(OUT, 'CNAME'), process.env.CUSTOM_DOMAIN + '\n');

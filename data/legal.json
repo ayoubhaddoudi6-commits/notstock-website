@@ -8,9 +8,13 @@
     "dsaEmail": "legal@notstock.app",
     "creatorsEmail": "creators@notstock.app",
     "website": "https://notstock.app",
-    "country": "the Netherlands"
+    "country": "the Netherlands",
+    "nameNl": "Ayoub Haddoudi, handelend onder de naam Plata services",
+    "addressNl": "Sint Petrusstraat 33, 6136 XM Sittard, Nederland",
+    "countryNl": "Nederland"
   },
   "updated": "28 November 2026",
+  "updated_nl": "28 november 2026",
   "version": "2026-11-02.1",
   "docs": [
     {
@@ -452,6 +456,451 @@
           "heading": "Software",
           "body": [
             "Not Stock is built with Expo and React Native and other open-source software under their own licences (MIT, Apache 2.0 and others)."
+          ]
+        }
+      ]
+    }
+  ],
+  "docs_nl": [
+    {
+      "key": "privacy",
+      "title": "Privacybeleid",
+      "summary": "Wat we verzamelen, waarom, wie ons helpt, hoe lang we het bewaren en wat je rechten zijn.",
+      "sections": [
+        {
+          "heading": "Wie we zijn",
+          "body": [
+            "Not Stock (eerder GoFast) wordt gerund door Ayoub Haddoudi, handelend onder de naam Plata services, Sint Petrusstraat 33, 6136 XM Sittard, Nederland (KvK 97239895). E-mail: support@notstock.app. Wij zijn de \"verwerkingsverantwoordelijke\" voor je persoonsgegevens volgens de Algemene verordening gegevensbescherming (AVG).",
+            "Vragen of verzoeken over je gegevens: privacy@notstock.app. We antwoorden binnen een maand.",
+            "Laatst bijgewerkt: 28 november 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
+          ]
+        },
+        {
+          "heading": "De korte versie",
+          "body": [
+            "Jij bepaalt hoe sociaal je wilt zijn. Nieuwe accounts beginnen privé (\"Vrienden\"). Je kunt op elk moment volledig Anoniem worden met de oogknop op de kaart.",
+            "We verkopen je gegevens niet, we tonen geen advertenties en we gebruiken geen tracking- of analysetools.",
+            "Je kunt al je gegevens downloaden en je account verwijderen in de app (Menu → Jouw gegevens)."
+          ]
+        },
+        {
+          "heading": "Wat we verzamelen en waarom",
+          "body": [
+            "Account: je e-mailadres en wachtwoord (het wachtwoord wordt versleuteld opgeslagen door onze hostingpartij; wij kunnen het niet zien). Log je in met Apple of Google, dan krijgen we van hen alleen je naam, je e-mailadres (bij Apple kun je het verbergen: we krijgen dan een privé-doorstuuradres) en een willekeurig account-ID; we krijgen nooit je Apple- of Google-wachtwoord, en ook niet je contacten of andere gegevens. Nodig om je een account te geven (overeenkomst).",
+            "Profiel (optioneel): weergavenaam, foto, woonplaats, je build, bio, Instagram-/TikTok-/YouTube-namen, accounttype en privacykeuzes. Gebruikt om je profiel te tonen aan de mensen die jij toestaat (overeenkomst).",
+            "Rijmodus (locatie op de achtergrond): nadat je Not Stock opent, blijft hij tot 15 minuten paraat op de achtergrond, en tijdens het rijden gebruikt hij je locatie op de achtergrond om je te waarschuwen, ook als een andere app open is of het scherm vergrendeld is. Hij stopt 15 minuten na het parkeren of als je hem uitzet. Met automatisch starten (Pro, optioneel, heeft locatietoegang \"Altijd\" nodig) start Not Stock ook vanzelf als de telefoon sneller gaat dan 15 km/u, en tussen ritten onthoudt hij alleen een gebied van 200 m rond waar je stopte, op je telefoon, om wakker te worden als je vertrekt. Dit locatiegebruik gebeurt op je telefoon: het wordt niet naar Not Stock gestuurd of door ons bewaard, behalve om de meldingen en flitsers om je heen te downloaden (we ontvangen het gebied dat je opvraagt, niet wie je bent). Je kunt het uitzetten via Menu → Rijmodus of in de instellingen van je telefoon. Grondslag: je toestemming.",
+            "Locatie: gebruikt op je telefoon voor de kaart, navigatie en waarschuwingen. Hij wordt alleen naar ons gestuurd als je: iets meldt (de locatie van de melding), in de gamechat schrijft (afgerond op ongeveer 1 km), \"Toon mij op de kaart\" aanzet (je positie: je vrienden zien hem precies, andere bestuurders afgerond op ongeveer 30 m; 1 dag bewaard), bij iemands rit instapt of iemand bij jou laat instappen (zie \"Samen rijden\"), je live locatie deelt in een rijsessie (alleen met die sessie), of een auto te koop zet (de plaats of een globaal gebied). Je parkeerplek blijft op je telefoon. Grondslag: je toestemming (telefoontoestemming en deze schakelaars) en de overeenkomst.",
+            "Je inhoud: posts, foto's, reacties, likes, chatberichten, spraakberichten, gevarenmeldingen en stemmen, auto's in je garage (inclusief het kenteken, mods en onderhoudshistorie), advertenties en biedingen, communityposts en carmeets. Gebruikt om die functies te leveren (overeenkomst).",
+            "Privéchats: de berichten die je verstuurt en ontvangt (tekst of een locatie die je zelf deelt), wanneer ze zijn verstuurd en geopend, wie ze heeft bewaard, je chatinstellingen (wie je berichten mag sturen, vriendschapsverzoeken aan of uit) en je vriendenlijst. Gebruikt om je chats af te leveren (overeenkomst). We lezen je chats niet. Een moderator ziet een bericht alleen als iemand het meldt: de melding bevat een kopie van dat ene bericht (gerechtvaardigd belang: veiligheid).",
+            "Bewaard: de posts, te koop staande auto's, communityposts en carmeets die je bewaart, wanneer je ze bewaarde, en bij auto's de prijs op dat moment (om prijswijzigingen te tonen). Alleen jij ziet wat je bewaart; degene die het plaatste krijgt nooit te horen wie het bewaarde. Gebruikt om de functie te leveren (overeenkomst).",
+            "Brandstofprijzen die je deelt: het tankstation, de brandstof, de prijs en de tijd (zonder je naam voor iedereen zichtbaar). Gebruikt om het goedkoopste tankstation te tonen (overeenkomst).",
+            "Pro en extra's: of je Pro hebt (en tot wanneer), gratis maanden via uitnodigingen, je OG-badge, je uitnodigingscode en wie zich ermee aanmeldde, en de tijden van de prestatiemeter die je zelf opslaat (tijd, snelheid, welke auto). Gebruikt om die functies te leveren (overeenkomst).",
+            "Creators: je Creator-abonnement (uit de App Store, via RevenueCat), of je profiel een creatorprofiel is, wie je volgt en wanneer (voor je volgersstatistieken), en, als je het blauwe vinkje aanvraagt, de Instagram- of TikTok-gebruikersnaam die je opgeeft, het aantal volgers dat je noemt, de code die we je geven, de uitkomst en de reden. Iemand van het Not Stock-team bekijkt je openbare Instagram- of TikTok-profiel om de code te controleren en te zien of de volgers echt zijn. Gebruikt om creatorprofielen te leveren en creators te verifiëren (overeenkomst), en om nadoen te voorkomen (gerechtvaardigd belang).",
+            "Veiligheid en misbruik voorkomen: meldingen die je doet, mensen die je blokkeert, limieten op hoe vaak je kunt posten, en technische logs (zoals IP-adres en apparaattype) die onze hostingpartij voor de beveiliging bijhoudt. Grondslag: ons gerechtvaardigd belang om Not Stock veilig te houden.",
+            "Instellingen op je telefoon: thema, geluiden, filters en vergelijkbare voorkeuren worden alleen op je apparaat bewaard (zie \"Cookies en opslag op je apparaat\").",
+            "Rijdiagnose (alleen als je die aanzet via Menu → Rijmodus → Testen): een klein logboek van wat Rijmodus deed, zoals wanneer gps-updates binnenkwamen, je afgeronde snelheid, welke soorten waarschuwingen er werden gegeven en eventuele fouten. Geen locaties. Na 7 dagen automatisch verwijderd. Gebruikt om problemen op te lossen (je toestemming)."
+          ]
+        },
+        {
+          "heading": "Wie verder gegevens verwerkt (en waarom)",
+          "body": [
+            "Supabase (hosting, database, inloggen en bestandsopslag), in de EU (Ierland). Zij treden op als onze verwerker onder een verwerkersovereenkomst.",
+            "Anthropic (AI-functies: zoeken met \"Omschrijf het\" en \"Ken je auto\"), alleen nadat je in de app akkoord gaat. We sturen alleen wat de functie nodig heeft: je zoektekst en ongeveer je locatie, of het merk, model, bouwjaar, de motor en de tune-stage van je auto. Niet je naam of e-mail. Anthropic zit in de Verenigde Staten; de doorgifte valt onder de standaardcontractbepalingen van de EU.",
+            "Kaart- en routediensten: Apple Kaarten toont de kaart. Zoeksuggesties en routes worden berekend door Stadia Maps (een bedrijf in de Verenigde Staten) op servers in de EU. De app vraagt het aan onze server en onze server vraagt het aan Stadia Maps, dus Stadia Maps ontvangt je zoektekst en het begin- en eindpunt van een route, maar niet je accountgegevens of je IP-adres. Is Stadia Maps niet bereikbaar, dan valt de app terug op gratis OpenStreetMap-diensten (Photon van komoot, Valhalla van FOSSGIS en OSRM), die dan dezelfde zoektekst of routepunten rechtstreeks van je telefoon ontvangen. Om misbruik te voorkomen telt onze server hoe vaak je zoekt en routes plant (per account, of met een eenrichtingscode gemaakt van je IP-adres als je niet bent ingelogd) en verwijdert die tellingen na 2 dagen. Wegafsluitingen komen van NDW (open data van de Nederlandse wegbeheerders); landelijke brandstofprijzen van het CBS.",
+            "RDW (de Nederlandse voertuigautoriteit) als je een kenteken opzoekt: het kenteken wordt naar de openbare open-datadienst van de RDW gestuurd.",
+            "Resend (e-mailbezorging) verstuurt onze accountmails, zoals het bevestigen van je e-mailadres en het resetten van je wachtwoord, vanaf noreply@notstock.app. Resend ontvangt je e-mailadres en de mail die het bezorgt. Het versturen gebeurt in de EU (Ierland); Resend is een bedrijf in de Verenigde Staten, dus de doorgifte valt onder de standaardcontractbepalingen van de EU.",
+            "Apple en Google bezorgen meldingen die we op je telefoon inplannen. Kies je \"Inloggen met Apple\" of \"Doorgaan met Google\", dan bevestigt Apple of Google aan ons wie je bent; op wat je in hun inlogscherm doet, is hun eigen privacybeleid van toepassing.",
+            "Betalingen voor Not Stock Pro lopen via Apple (App Store). We zien nooit je kaart- of bankgegevens. Om te weten of je Pro hebt, gebruiken we RevenueCat (VS): dat ontvangt je willekeurige Not Stock-account-ID, je aankoopgeschiedenis (product, data, prijs, land) en basisinformatie over je apparaat en de app. Doorgifte naar de VS valt onder de standaardcontractbepalingen van de EU. Grondslag: de overeenkomst (je abonnement) en onze wettelijke plicht om een financiële administratie bij te houden.",
+            "We verkopen nooit persoonsgegevens. We delen ze alleen als de wet ons daartoe verplicht (bijvoorbeeld een rechterlijk bevel)."
+          ]
+        },
+        {
+          "heading": "Wie wat kan zien",
+          "body": [
+            "Openbaar: iedereen op Not Stock kan je profiel en posts zien. Privé (\"alleen vrienden\"): anderen zien alleen je naam, @gebruikersnaam, bio en aantal volgers; je foto, posts, garage, woonplaats en socials zijn alleen voor geaccepteerde vrienden en mensen in je rijsessie. Anoniem: niemand kan je profiel of posts zien of vinden, en je naam is verborgen in chats.",
+            "Je garage heeft een eigen instelling: iedereen die je profiel kan zien, alleen vrienden, of alleen jij. Losse auto's kun je ook verbergen. Een auto die je te koop zet, is in de advertentie voor iedereen zichtbaar, want daar is een advertentie voor.",
+            "Zoeken: andere bestuurders kunnen openbare en privé-accounts vinden op @gebruikersnaam of naam (van een privé-account zie je alleen het kleine kaartje). Anonieme accounts verschijnen nooit in zoekresultaten.",
+            "Menu → Privacy en veiligheid toont in een tabel precies wat anderen en je vrienden met je huidige instellingen kunnen zien.",
+            "Op de kaart: met \"Toon mij op de kaart\" aan verschijnt je auto zolang Not Stock open is. Openbaar: iedereen bij jou in de buurt ziet hem, afgerond op ongeveer 30 m. Vrienden (ook met een privéprofiel): je geaccepteerde vrienden zien je precieze positie. Anoniem: niemand ziet je op de kaart.",
+            "Samen rijden: iemand in je auto kan bij je rit instappen (en jij bij die van een ander). Andere bestuurders zien dan één stip voor de auto met het aantal mensen erin; als ze erop tikken, zien ze elke persoon alleen voor zover diens eigen privacy-instelling dat toestaat (anders \"Anonieme bestuurder\"). Om in te stappen moeten beide telefoons binnen ongeveer 150 m van elkaar zijn; daarvoor vergelijken we jullie precieze posities, die we aan niemand tonen. Vrienden stappen meteen in, anderen pas nadat de bestuurder ja zegt. Je kunt dit uitzetten met \"Passagiers laten meerijden\". Wie met wie meereed, bewaren we tot 2 dagen na de rit.",
+            "Onlinestatus: je geaccepteerde vrienden zien wanneer je online bent of rijdt (een rood stipje, of 🚗) en wanneer je voor het laatst actief was, tot 7 dagen terug. Onbekenden zien het nooit. Zet het uit met \"Laat vrienden zien wanneer ik online ben\". We bewaren alleen het tijdstip waarop je voor het laatst actief was en of je rijdt, elke minuut overschreven, en verwijderen het samen met je account.",
+            "Gevarenmeldingen tonen nooit wie ze heeft gedaan.",
+            "De partychat is zichtbaar voor de leden van die sessie. De gamechat is 2 dagen zichtbaar voor bestuurders in de buurt.",
+            "Party-uitnodigingen: je kunt alleen je geaccepteerde vrienden uitnodigen. Zij zien je naam en de naam van de party. Uitnodigingen verlopen na 2 uur en worden met de party verwijderd (uiterlijk na 30 dagen).",
+            "Privéchats zijn alleen zichtbaar voor jullie tweeën. Denk eraan dat de ander een bericht kan bewaren of een screenshot kan maken, dus stuur alleen wat je oké vindt als diegene het houdt.",
+            "Jij kiest wie je berichten mag sturen: iedereen (nieuwe mensen komen binnen als berichtverzoek, max. 3 berichten tot je antwoordt), alleen vrienden, of niemand. Creatorprofielen zijn openbaar, kunnen door iedereen worden gevolgd en kunnen geen vriendschapsverzoeken ontvangen.",
+            "Communities: in een openbare community kan iedereen de posts, meets en leden zien. In een privécommunity kan iedereen de naam, beschrijving, regels en het aantal leden zien, maar alleen leden zien de posts, meets en ledenlijst. Een verborgen community is alleen zichtbaar voor de leden en de mensen die zij uitnodigen. Als je een community verlaat, wordt wat je daar plaatste niet verwijderd; verwijder het eerst zelf als je wilt dat het weg is.",
+            "Als je vraagt om lid te worden van een community, zien de beheerders en moderators je profiel en je antwoorden op hun vragen. Zij beslissen wie erin komt. Beheerders en moderators van een community zien ook wie daar gedempt of verbannen is, en een logboek van wat de moderators hebben gedaan (met namen).",
+            "Advertenties zijn openbaar, inclusief de contactgegevens die je zelf toevoegt.",
+            "Opgeslagen prestatietijden zijn zichtbaar voor de mensen die je profiel kunnen zien, en op de ranglijst voor je vrienden. De Pro-kroon en de OG-badge staan op je profiel."
+          ]
+        },
+        {
+          "heading": "Hoe lang we het bewaren",
+          "body": [
+            "Privéchatberichten: verwijderd 24 uur nadat ze zijn verstuurd (binnen het uur daarna weggehaald), tenzij jij of de ander ze heeft bewaard; bewaarde berichten blijven tot jullie ze allebei niet meer bewaren, een van jullie de chat voor zichzelf wist of een account wordt verwijderd. Een gemeld bericht bewaren we tot de melding is afgehandeld (max. 1 jaar). Gedeelde brandstofprijzen: 90 dagen.",
+            "Je positie op de kaart: 1 dag. Wie samen in een auto reed: 2 dagen. Gamechat: 2 dagen. Spraakberichten: 7 dagen. Gevarenmeldingen: tot ze verlopen plus 7 dagen. Partychat en sessiepins: 30 dagen. De privékoppeling tussen jou en een gevarenmelding (alleen gebruikt om spam te stoppen, nooit getoond): 30 dagen. Afgehandelde meldingen van inhoud: 1 jaar.",
+            "Je profiel, garage, posts, advertenties en andere inhoud: tot je ze of je account verwijdert.",
+            "Bewaarde items: tot je ze weghaalt of je account verwijdert. Wordt het origineel verwijderd of privé gemaakt, dan staat het niet meer in je Bewaard.",
+            "Aanvragen voor het blauwe vinkje (gebruikersnaam, opgegeven volgers, code, uitkomst): zolang je account bestaat, zodat we kunnen zien wie is geverifieerd en waarom.",
+            "Lidmaatschapsverzoeken voor communities en je antwoorden: tot een beheerder beslist, daarna 30 dagen. Community-uitnodigingen: 30 dagen. Bans en dempingen in communities: tot ze aflopen, plus 30 dagen (permanente bans tot ze worden opgeheven). Het moderatielogboek van een community: 1 jaar. Tellers om spam te stoppen (hoe vaak je postte, reageerde, stemde, lid werd of uitnodigde): 2 dagen.",
+            "Je abonnementsstatus, gratis maanden en OG-badge: zolang je account bestaat. Apple bewaart de betaalgegevens zelf; wij ontvangen geen kaartgegevens.",
+            "Als je je account verwijdert, wordt alles wat eraan gekoppeld is meteen gewist, inclusief je foto's. Kopieën in de back-ups van onze hostingpartij verdwijnen binnen 30 dagen. Gevarenmeldingen die je deed, blijven zonder je naam op de kaart tot ze verlopen, en communities die je bent begonnen, gaan over naar een ander lid."
+          ]
+        },
+        {
+          "heading": "Je rechten",
+          "body": [
+            "Je kunt je gegevens inzien, corrigeren, downloaden (overdraagbaarheid) en verwijderen, bezwaar maken tegen verwerking op basis van gerechtvaardigd belang, de verwerking laten beperken en je toestemming altijd intrekken (bijvoorbeeld door locatie, \"Toon mij op de kaart\" of AI-functies uit te zetten). Intrekken van toestemming heeft geen gevolgen voor wat daarvoor al is gebeurd.",
+            "Het meeste hiervan kun je zelf in de app doen: Menu → Profiel bewerken, Privacy, Jouw gegevens. Voor al het andere mail je naar privacy@notstock.app.",
+            "Je kunt een klacht indienen bij de Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl), of bij de toezichthouder in het land waar je woont."
+          ]
+        },
+        {
+          "heading": "Leeftijd",
+          "body": [
+            "Not Stock is voor mensen van 16 jaar en ouder. Ben je jonger, gebruik het dan niet. Als we ontdekken dat iemand onder de 16 een account heeft, verwijderen we dat."
+          ]
+        },
+        {
+          "heading": "Geen geautomatiseerde besluiten",
+          "body": [
+            "We nemen geen besluiten over je die alleen op geautomatiseerde verwerking zijn gebaseerd en die rechtsgevolgen of vergelijkbare ingrijpende gevolgen hebben. Ons woordfilter schermt alleen beledigende woorden af."
+          ]
+        },
+        {
+          "heading": "Beveiliging",
+          "body": [
+            "Gegevens worden versleuteld verstuurd, de toegang is beperkt met databaseregels, en we beperken hoeveel elk account kan posten om misbruik te stoppen. Geen enkel systeem is perfect: als een datalek jou raakt, laten we het jou en de toezichthouder weten zoals de wet vereist."
+          ]
+        },
+        {
+          "heading": "Wijzigingen",
+          "body": [
+            "Als we dit beleid op een belangrijke manier wijzigen, laten we het je in de app weten en vragen we je waar nodig opnieuw akkoord te gaan."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Gebruiksvoorwaarden",
+      "summary": "De afspraken tussen jou en Not Stock.",
+      "sections": [
+        {
+          "heading": "Over deze voorwaarden",
+          "body": [
+            "Deze voorwaarden zijn een overeenkomst tussen jou en Ayoub Haddoudi, handelend onder de naam Plata services, die de Not Stock-app runt (eerder GoFast). Door een account te maken ga je ermee akkoord. Het Nederlands recht is van toepassing; de rechter in Nederland is bevoegd, maar als consument houd je de bescherming van het recht van het land waar je woont.",
+            "Laatst bijgewerkt: 28 november 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
+          ]
+        },
+        {
+          "heading": "Rij veilig en houd je aan de wet",
+          "body": [
+            "Je bent altijd zelf verantwoordelijk voor hoe je rijdt. Houd je ogen op de weg, volg de verkeersregels en snelheidslimieten, en houd of bedien je telefoon niet tijdens het rijden (in Nederland is dat verboden; gebruik een telefoonhouder en spraakfuncties, of laat een passagier de app bedienen).",
+            "Waarschuwingen, routes, snelheidslimieten en flitserlocaties komen van gebruikers en open data en kunnen fout, te laat of onvolledig zijn. Vertrouw er nooit op in plaats van je eigen ogen en de verkeersborden.",
+            "Flitserwaarschuwingen zijn niet overal toegestaan. Not Stock zet ze automatisch uit waar we weten dat ze verboden zijn (bijvoorbeeld in Duitsland en Zwitserland), maar je bent zelf verantwoordelijk voor het volgen van de lokale wet.",
+            "Not Stock is niet bedoeld om te racen of de politie te ontlopen. Gebruik het niet voor iets illegaals.",
+            "Not Stock steunt, stimuleert of beloont geen te hard rijden, straatraces, stunts of ander gevaarlijk rijgedrag. Snelheids- en flitserwaarschuwingen zijn er om je te helpen binnen de limiet te blijven. De prestatiemeter is alleen voor afgesloten circuits en privéterrein met toestemming; dat bevestig je voordat een run wordt opgeslagen of gedeeld, en runs op de openbare weg zijn niet toegestaan.",
+            "Rijmodus houdt waarschuwingen op de achtergrond aan en kan (met Pro) vanzelf starten. Dat hangt af van je telefoon: iOS of Android kan apps op de achtergrond pauzeren of stoppen (bijvoorbeeld bij een lege batterij of de energiebesparingsmodus), waardoor een waarschuwing gemist kan worden. Vertrouw nooit alleen op Not Stock: let altijd op de weg en de borden. Rijmodus gebruikt gps en batterij zoals elke navigatie-app.",
+            "Typen staat uit als de telefoon op rijsnelheid beweegt. Gebruik spraak en de walkietalkie, stop even, of laat een passagier de app gebruiken. \"Ik ben passagier\" kiezen terwijl je zelf rijdt, is een overtreding van deze voorwaarden.",
+            "Waarschuwingen, snelheidslimieten, trajecten en meldingen komen uit openbare data en van andere bestuurders en kunnen fout of onvolledig zijn. Volg altijd de verkeersborden en de politie; Not Stock is niet aansprakelijk voor boetes, ongelukken of schade door hoe je rijdt."
+          ]
+        },
+        {
+          "heading": "Je account",
+          "body": [
+            "Je moet 16 jaar of ouder zijn. Geef juiste informatie, houd je wachtwoord (of je Apple- of Google-account) veilig en deel je account niet.",
+            "Elke @gebruikersnaam is uniek. Namen die alleen verschillen door punten, underscores of lijkende tekens (zoals 0 en o) gelden als dezelfde naam, en namen die doen alsof ze van Not Stock of iemand anders zijn, zijn niet toegestaan.",
+            "Je kunt inloggen met e-mail en wachtwoord, Inloggen met Apple of Doorgaan met Google. Gebruiken ze hetzelfde (bevestigde) e-mailadres, dan openen ze hetzelfde Not Stock-account. Verberg je je e-mailadres bij Apple, dan wordt dat een apart account, dus log steeds op dezelfde manier in.",
+            "Je kunt je account op elk moment verwijderen in de app (Menu → Jouw gegevens)."
+          ]
+        },
+        {
+          "heading": "Creatorprofielen en het blauwe vinkje",
+          "body": [
+            "Een creatorprofiel is voor influencers, autopagina's en clubs. Het heeft een Creator-abonnement nodig (zie de Abonnementsvoorwaarden). Het is openbaar, mensen volgen het, en het kan geen vriendschapsverzoeken ontvangen. Je kunt op elk moment terug naar een bestuurdersprofiel.",
+            "Het blauwe vinkje betekent één ding: het Not Stock-team heeft gecontroleerd dat deze creator eigenaar is van het gekoppelde Instagram- of TikTok-account en daar minstens 5.000 echte volgers heeft. Het is niet te koop en zit in geen enkel abonnement. Het zegt niets over iemands identiteit buiten dat account, en het is geen aanbeveling door Not Stock.",
+            "Om het aan te vragen geef je je gebruikersnaam en aantal volgers op en zet je de code die we je geven in je bio. We kunnen het weigeren of later weghalen, bijvoorbeeld bij gekochte of neppe volgers, je voordoen als iemand anders, een gewijzigde gebruikersnaam naar een andere persoon of een ander merk, of ernstige overtredingen van deze voorwaarden. Als je profiel geen creatorprofiel meer is, wordt het blauwe vinkje weggehaald.",
+            "Creators moeten zich aan de regels voor reclame houden: word je betaald of krijg je iets gratis om een product te promoten, zeg dat dan duidelijk in je post (bijvoorbeeld #ad of \"betaalde samenwerking\")."
+          ]
+        },
+        {
+          "heading": "Je inhoud",
+          "body": [
+            "Wat je plaatst (foto's, posts, berichten, advertenties) blijft van jou. Je geeft Not Stock een gratis, wereldwijde licentie om het binnen de app te hosten, te tonen en te delen met de mensen die jij toestaat, alleen om Not Stock te laten werken. Deze licentie eindigt als je de inhoud of je account verwijdert (behalve meldingen die anoniem op de kaart blijven tot ze verlopen).",
+            "Plaats alleen wat je mag plaatsen. Volg de Communityrichtlijnen.",
+            "Andere bestuurders die je posts, advertenties en meets kunnen zien, kunnen ze opslaan in hun privélijst \"Bewaard\". Bewaren is alleen een bladwijzer: het geeft geen recht om je inhoud te kopiëren, te downloaden of opnieuw te plaatsen. Als je iets verwijdert of privé maakt, verdwijnt het uit ieders Bewaard."
+          ]
+        },
+        {
+          "heading": "Communities",
+          "body": [
+            "Iedereen kan een community starten (gratis: 1, Pro: tot 5) en wordt daarvan beheerder. Beheerders bepalen hoe het werkt: openbaar, privé (mensen vragen om lid te worden) of verborgen (alleen op uitnodiging), vragen voor nieuwe leden, regels, een welkomstbericht, posttags, of nieuwe posts goedgekeurd moeten worden, slow mode, en hoe lang nieuwe leden moeten wachten voordat ze mogen posten. Beheerders kunnen moderators en andere beheerders aanstellen.",
+            "Degene die een community is begonnen, of de laatste beheerder, kan hem verwijderen. Alles erin (posts, reacties, meets, lidmaatschappen) wordt dan voor iedereen verwijderd en kan niet worden teruggezet. Dat kan niet zolang meldingen over de inhoud nog openstaan.",
+            "Beheerders en moderators mogen lidmaatschapsverzoeken goedkeuren of afwijzen, posts goedkeuren, verwijderen, vastzetten of sluiten, reacties verwijderen, en leden van hun community dempen (een tijd niet posten of reageren), verwijderen of verbannen. Dat moeten ze eerlijk doen en volgens de regels van hun community, deze voorwaarden en de Communityrichtlijnen. Elke actie wordt vastgelegd voor het team van de community. Beheerders en moderators zijn leden zoals jij, geen medewerkers van Not Stock.",
+            "De regels van een community gelden bovenop de onze, nooit in plaats daarvan. Not Stock kan nog steeds inhoud verwijderen, beheerders wijzigen of een community sluiten die deze voorwaarden of de wet overtreedt, ook als de community privé of verborgen is. Privé betekent niet geheim: leden kunnen zien en screenshotten wat je plaatst, en gemelde inhoud wordt door onze moderators gecontroleerd.",
+            "Om spam te stoppen en Not Stock voor iedereen draaiende te houden, zijn er limieten op hoe vaak je kunt posten, reageren, stemmen, lid worden van communities, mensen uitnodigen en melden (bijvoorbeeld 20 meldingen per dag). Kom je er een tegen, wacht dan een paar minuten en probeer het opnieuw."
+          ]
+        },
+        {
+          "heading": "Moderatie",
+          "body": [
+            "Je kunt inhoud melden en mensen blokkeren. We bekijken meldingen en kunnen inhoud verwijderen of accounts beperken of sluiten die deze voorwaarden, de Communityrichtlijnen of de wet overtreden. Als we dat doen, vertellen we je waarom en hoe je bezwaar kunt maken (tenzij het om spam gaat of de wet het niet toestaat).",
+            "Meld illegale inhoud in de app of per e-mail (support@notstock.app). Autoriteiten kunnen ons bereiken via legal@notstock.app (Engels of Nederlands)."
+          ]
+        },
+        {
+          "heading": "Vrienden en privéchats",
+          "body": [
+            "Je kunt bestuurders als vriend toevoegen (als ze vriendschapsverzoeken toestaan) en privé chatten met bestuurders die berichten van jou accepteren. Jij bepaalt wie je berichten mag sturen via Instellingen → Privacy en veiligheid: iedereen, alleen vrienden, of niemand.",
+            "Berichten verdwijnen 24 uur na verzending, tenzij een van jullie ze bewaart. Verdwijnen betekent niet geheim: de ander kan een bericht bewaren of screenshotten, dus stuur nooit iets waarvan je niet wilt dat het bewaard blijft.",
+            "Gebruik de chat niet om te intimideren, te bedreigen, te spammen, op te lichten, illegale dingen te verkopen, straatraces te organiseren of seksuele inhoud te sturen. Vraag nooit iemand om naaktfoto's, en neem nooit contact op met mensen van wie je weet dat ze jonger dan 16 zijn. Wie deze regels breekt, kan zijn account kwijtraken en, als de wet dat vereist, bij de politie worden gemeld.",
+            "Meld een bericht door het lang ingedrukt te houden. De melding stuurt een kopie van dat bericht naar onze moderators. Blokkeer iemand om de chat voor jullie allebei meteen te beëindigen.",
+            "Typen staat uit terwijl je rijdt. Lees en antwoord pas als je veilig stilstaat, of laat een passagier het doen."
+          ]
+        },
+        {
+          "heading": "Not Stock Pro (abonnement)",
+          "body": [
+            "Not Stock is gratis te gebruiken. Not Stock Pro is een optioneel betaald abonnement met extra functies. De volledige voorwaarden staan in de Abonnementsvoorwaarden (Menu → Juridisch). Op je gebruik van de app is ook de standaard Licensed Application End User License Agreement van Apple van toepassing.",
+            "Veiligheidsfuncties (waarschuwingen voor gevaren en politie, en melden) zijn altijd gratis."
+          ]
+        },
+        {
+          "heading": "Marktplaats",
+          "body": [
+            "Not Stock brengt mensen alleen bij elkaar. Verkopen gaan rechtstreeks tussen koper en verkoper; wij zijn daar geen partij in en controleren geen auto's, prijzen of mensen. Controleer de auto, de papieren en de verkoper voordat je betaalt. Betaal nooit vooruit aan iemand die je niet hebt ontmoet."
+          ]
+        },
+        {
+          "heading": "AI-functies",
+          "body": [
+            "Sommige functies gebruiken AI om plaatsen voor te stellen of veelvoorkomende problemen en onderhoudspunten van je auto te beschrijven. AI kan zich vergissen. Check het altijd in je handleiding of bij een monteur voordat je ernaar handelt."
+          ]
+        },
+        {
+          "heading": "Partners en links",
+          "body": [
+            "Sommige links (bijvoorbeeld naar onderdelenwinkels of pechhulpdiensten) kunnen Not Stock een commissie opleveren. Dat verandert niets aan jouw prijs. We zijn niet verantwoordelijk voor producten of websites van andere bedrijven."
+          ]
+        },
+        {
+          "heading": "Kaarten, navigatie en waarschuwingen",
+          "body": [
+            "JE GEBRUIKT DEZE APP VOOR REALTIME ROUTEBEGELEIDING VOLLEDIG OP EIGEN RISICO. LOCATIEGEGEVENS ZIJN MOGELIJK NIET NAUWKEURIG. (YOUR USE OF THIS REAL-TIME ROUTE GUIDANCE APPLICATION IS AT YOUR SOLE RISK. LOCATION DATA MAY NOT BE ACCURATE.)",
+            "De kaarten komen van Apple (Apple Kaarten). Routes, wegafsluitingen, flitsers en meldingen komen uit andere bronnen en van andere bestuurders, en kunnen onvolledig, te laat of fout zijn. Volg altijd de verkeersborden, de verkeersregels en de situatie op de weg; die gaan voor.",
+            "Not Stock is geen hulpdienst en is niet gemaakt om een voertuig mee te besturen. Bel bij nood 112."
+          ]
+        },
+        {
+          "heading": "Beschikbaarheid en aansprakelijkheid",
+          "body": [
+            "Not Stock wordt geleverd \"zoals het is\". We doen ons best om het draaiende te houden, maar kunnen niet beloven dat het altijd beschikbaar of foutloos is.",
+            "Voor zover de wet het toestaat, zijn we niet aansprakelijk voor indirecte schade, of voor schade doordat je vertrouwde op waarschuwingen, routes, flitsergegevens, AI-suggesties, deals op de marktplaats of inhoud van andere gebruikers. Niets in deze voorwaarden beperkt aansprakelijkheid die volgens de wet niet beperkt kan worden (zoals bij opzet of grove nalatigheid)."
+          ]
+        },
+        {
+          "heading": "Wijzigingen",
+          "body": [
+            "We kunnen deze voorwaarden bijwerken. Als een wijziging voor jou belangrijk is, laten we het je in de app weten voordat die ingaat en vragen we je opnieuw akkoord te gaan.",
+            "We verbeteren de app regelmatig. Kleine updates (oplossingen en verbeteringen) worden automatisch op de achtergrond gedownload en gelden de volgende keer dat je Not Stock opent; grotere updates komen via de App Store of Google Play. Sommige functies hebben mogelijk de nieuwste versie nodig om veilig te blijven werken."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "subscription",
+      "title": "Abonnementsvoorwaarden",
+      "summary": "Hoe Not Stock Pro, de Creator-abonnementen, de gratis proefperiode, betalen, verlengen en opzeggen werken.",
+      "sections": [
+        {
+          "heading": "Wat je krijgt",
+          "body": [
+            "Altijd gratis: de kaart en navigatie, alle waarschuwingen voor gevaren, politie en flitsers (waar de wet ze toestaat), waarschuwingen op de achtergrond tijdens het rijden, melden, partychat met je crew, gamechat met een radiobereik van 5 km, de feed, communities (1 starten), de markt (1 auto te koop, 10 foto's), 1 auto in je garage met herinneringen voor motorolie en APK, en de 0–100 km/u-timer.",
+            "Not Stock Pro voegt toe: automatisch starten (Not Stock start vanzelf als je rijdt), een radiobereik van 30 km voor gamechat en spraak, police heat (wanted-sterren en de rode heat-zones op de kaart), het volledige onderhoudsplan met km-voorspellingen en een herinnering voor elk onderdeel, een onbeperkte garage, de prestatiemeter voor 100–200 km/u en ¼ mijl plus de ranglijst met vrienden, tot 3 auto's tegelijk te koop met 30 foto's per auto, tot 5 communities starten, AI-functies (zoeken met \"Omschrijf het\" en \"Ken je auto\"), personalisatie (appkleuren, kaarticonen, een geluid per melding) en de Pro-kroon op je profiel.",
+            "Eindigt Pro, dan wordt niets van wat je hebt gemaakt verwijderd: je auto's, historie, advertenties en communities blijven. Je kunt alleen niet meer toevoegen dan de gratis limieten tot je weer een abonnement neemt."
+          ]
+        },
+        {
+          "heading": "Abonnementen en prijs",
+          "body": [
+            "Maandelijks: € 4,99 per maand. Jaarlijks: € 39,99 per jaar. Prijzen zijn inclusief btw. De exacte prijs in jouw land en munteenheid zie je in de App Store voordat je bevestigt, en die prijs geldt.",
+            "Als we ooit de prijs verhogen, laat Apple je dat eerst weten en vraagt het, waar de wet dat vereist, je toestemming. Geef je die niet, dan eindigt je abonnement aan het einde van de periode waarvoor je hebt betaald."
+          ]
+        },
+        {
+          "heading": "Creator-abonnementen",
+          "body": [
+            "Creator: € 14,99 per maand. Een creatorprofiel dat mensen volgen (geen vriendschapsverzoeken), de creatorbadge, volgersstatistieken, het recht om het blauwe vinkje aan te vragen, en alles van Not Stock Pro.",
+            "Creator Plus: € 39,99 per maand. Alles van Creator, plus: als je het blauwe vinkje hebt, staat je profiel bij \"Uitgelichte creators\" bovenaan de Feed voor iedereen, en sta je hoger in de zoekresultaten.",
+            "Betalen voor een Creator-abonnement geeft je nooit vanzelf het blauwe vinkje; zie \"Creatorprofielen en het blauwe vinkje\" in de Gebruiksvoorwaarden. Prijzen zijn inclusief btw; de App Store toont de exacte prijs voordat je bevestigt. Betalen, automatisch verlengen, opzeggen en terugbetalen werken hetzelfde als bij Pro (hieronder). Creator-abonnementen hebben geen gratis proefperiode.",
+            "Als je Creator-abonnement eindigt, wordt je profiel weer een bestuurdersprofiel en wordt het blauwe vinkje weggehaald. Je volgers blijven bewaard, dus ze komen terug als je opnieuw een abonnement neemt."
+          ]
+        },
+        {
+          "heading": "Gratis proefperiode",
+          "body": [
+            "Nieuwe abonnees kunnen een gratis proefperiode van 7 dagen krijgen (één keer per Apple ID). Zeg je niet minstens 24 uur voor het einde van de proefperiode op, dan start het abonnement dat je koos automatisch en wordt je Apple ID belast.",
+            "Zeg je op tijdens de proefperiode, dan blijft Pro aan tot het einde van de proefperiode en betaal je niets."
+          ]
+        },
+        {
+          "heading": "OG-leden",
+          "body": [
+            "De eerste 10.000 bestuurders van wie de eerste betaalde Pro-periode (na een eventuele proefperiode) in het eerste jaar van Not Stock begint, krijgen een permanente OG-badge.",
+            "Verhogen we later de prijs, dan houden OG-leden de prijs waarvoor ze zich aanmeldden, zolang hun abonnement zonder onderbreking doorloopt. Zeg je op en neem je later opnieuw een abonnement, dan geldt de prijs van dat moment. De OG-badge zelf blijft voor altijd. De badge heeft geen geldwaarde."
+          ]
+        },
+        {
+          "heading": "Vrienden uitnodigen",
+          "body": [
+            "Voor elke 3 vrienden die zich met jouw uitnodigingscode aanmelden en de voorwaarden accepteren, krijg je 1 maand Pro gratis. Gratis maanden worden achter elkaar opgeteld, worden nooit automatisch verlengd en worden nooit in rekening gebracht. Een vriend telt maar één keer. We kunnen beloningen inhouden of intrekken bij neppe, dubbele of misbruikende accounts. We kunnen het uitnodigingsprogramma voor de toekomst wijzigen of stoppen; maanden die je al hebt verdiend, blijven."
+          ]
+        },
+        {
+          "heading": "Betalen en automatisch verlengen",
+          "body": [
+            "Je koopt Pro bij Apple via In-App Purchase. De betaling wordt van je Apple ID afgeschreven als je bevestigt (of als de gratis proefperiode eindigt).",
+            "Het abonnement wordt automatisch verlengd voor dezelfde periode en prijs, tenzij je minstens 24 uur voor het einde van de huidige periode opzegt. De verlenging wordt binnen 24 uur voor het einde van de periode van je Apple ID afgeschreven."
+          ]
+        },
+        {
+          "heading": "Opzeggen",
+          "body": [
+            "Zeg op wanneer je wilt: Menu → Abonnement beheren, of iPhone-instellingen → je naam → Abonnementen → Not Stock. Je houdt Pro tot het einde van de periode waarvoor je hebt betaald. De app of je Not Stock-account verwijderen zegt het abonnement bij Apple niet op, dus zeg het daar ook op."
+          ]
+        },
+        {
+          "heading": "Terugbetalingen en je herroepingsrecht",
+          "body": [
+            "Apple regelt alle betalingen en terugbetalingen. Vraag een terugbetaling aan via reportaproblem.apple.com.",
+            "Woon je in de EU, dan heb je het recht om de aankoop binnen 14 dagen zonder opgaaf van reden te herroepen, via Apple op reportaproblem.apple.com. Pro start meteen als je een abonnement neemt, en dat gebruik telt mee in wat Apple daarbij mag meewegen."
+          ]
+        },
+        {
+          "heading": "Je account en apparaten",
+          "body": [
+            "Pro is gekoppeld aan je Not Stock-account en je Apple ID. Gebruik \"Aankopen herstellen\" om het op een nieuw apparaat terug te krijgen.",
+            "Sluiten we je account wegens ernstige overtredingen van de Gebruiksvoorwaarden, dan krijg je de resterende periode niet terugbetaald, tenzij de wet anders bepaalt."
+          ]
+        },
+        {
+          "heading": "Wijzigingen in Pro",
+          "body": [
+            "We blijven Not Stock verbeteren en kunnen functies wijzigen. We halen geen belangrijke Pro-functie weg tijdens een periode waarvoor je al hebt betaald zonder het je van tevoren te laten weten. Maakt een wijziging Pro duidelijk slechter voor je, dan kun je opzeggen en Apple om een terugbetaling vragen.",
+            "Vragen: support@notstock.app."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "guidelines",
+      "title": "Communityrichtlijnen",
+      "summary": "Houd Not Stock een goede plek voor autoliefhebbers.",
+      "sections": [
+        {
+          "heading": "Wees een goede bestuurder en een goed mens",
+          "body": [
+            "Geen intimidatie, bedreigingen, pesten of haat (om afkomst, religie, herkomst, gender, seksualiteit, beperking of wat dan ook).",
+            "Geen seksuele inhoud, geen naakt, en niets waarbij minderjarigen betrokken zijn.",
+            "Geen illegale inhoud of activiteiten: geen uitnodigingen voor straatraces, geen gestolen auto's of onderdelen, geen oplichting, geen nepadvertenties.",
+            "Geen kentekens of gezichten van anderen filmen of plaatsen om ze aan de schandpaal te nagelen of te ontmaskeren. Deel geen privégegevens van iemand anders.",
+            "Geen spam of misleidende meldingen. Valse gevaren- of politiemeldingen brengen mensen in gevaar. Brandstofprijzen moeten zijn wat er echt op de pomp staat.",
+            "Stap alleen in bij een rit als je echt in die auto zit, en blijf niet vragen bij iemand die nee zei.",
+            "Privéchats: geen ongewenste berichten nadat iemand je negeert of blokkeert, geen druk zetten, geen seksuele berichten of verzoeken om foto's, geen oplichting of deals die te mooi zijn om waar te zijn. Respecteer \"alleen vrienden\" en \"chat uit\".",
+            "Respecteer auteursrecht: plaats alleen foto's en video's die je zelf hebt gemaakt of mag gebruiken. Iemands post bewaren is prima; zijn foto's als die van jezelf opnieuw plaatsen niet."
+          ]
+        },
+        {
+          "heading": "Communities, beheerders en moderators",
+          "body": [
+            "Volg de regels van elke community waar je lid van wordt, bovenop deze richtlijnen. Gebruik de tags die de beheerders hebben ingesteld, en spam niet dezelfde post in meerdere communities.",
+            "Privé- en verborgen communities volgen deze richtlijnen ook. Gebruik ze niet om straatraces te organiseren, gestolen spullen te delen of iemand te intimideren.",
+            "Beheerders en moderators: wees eerlijk en consequent, leg je regels uit, verban mensen niet om persoonlijke redenen, en gebruik toelatingsvragen nooit om privégegevens te vragen, zoals adressen, telefoonnummers, identiteitsbewijzen of foto's van mensen. Vragen naar iemands auto of regio is prima.",
+            "Deel wat in een privécommunity is geplaatst niet daarbuiten om iemand aan de schandpaal te nagelen of te ontmaskeren."
+          ]
+        },
+        {
+          "heading": "Wat er gebeurt als iemand de regels breekt",
+          "body": [
+            "Beledigende woorden worden automatisch afgeschermd. Gemelde inhoud wordt bekeken; we kunnen die verwijderen en het account waarschuwen, beperken of sluiten. Ernstige illegale inhoud kan aan de politie worden doorgegeven.",
+            "Gebruik Melden bij een post, reactie, bericht, advertentie of profiel, en Blokkeren om te voorkomen dat iemand je ziet of contact met je opneemt."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "storage",
+      "title": "Cookies en opslag op je apparaat",
+      "summary": "Not Stock gebruikt geen cookies voor tracking en geen advertenties of analytics.",
+      "sections": [
+        {
+          "heading": "Geen tracking",
+          "body": [
+            "Apps gebruiken geen browsercookies, maar dezelfde regels (de Europese ePrivacy-regels, in Nederland de Telecommunicatiewet) gelden voor alles wat een app op je telefoon opslaat. Not Stock slaat alleen op wat strikt nodig is voor de functies die je gebruikt, dus een toestemmingsbanner is niet nodig.",
+            "We gebruiken geen advertenties, analytics, fingerprinting of tracking tussen apps, dus Apples melding \"Vraag app om niet te volgen\" is niet van toepassing."
+          ]
+        },
+        {
+          "heading": "Wat we op je telefoon opslaan",
+          "body": [
+            "Je inlogsessie (zodat je ingelogd blijft).",
+            "Je instellingen: thema en appkleur, geluiden en stem, kaarticoon, kleur van routepunten, keuzes voor chatmeldingen, marktfilters en recente zoekopdrachten.",
+            "Je huidige parkeersessie (locatie en tijd). Die wordt nooit naar ons gestuurd.",
+            "Ingeplande herinneringen (onderhoud, parkeren) worden bewaard door het meldingensysteem van je telefoon.",
+            "Je kunt dit allemaal wissen door uit te loggen en de app te verwijderen."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "safety",
+      "title": "Veiligheid en flitsers",
+      "summary": "Hoe je Not Stock veilig gebruikt, en waar flitserwaarschuwingen zijn toegestaan.",
+      "sections": [
+        {
+          "heading": "Gebruik Not Stock veilig",
+          "body": [
+            "Stel je route en instellingen in voordat je gaat rijden. Gebruik een telefoonhouder. Typ, scrol of lees geen chats tijdens het rijden: gebruik de grote knoppen, gesproken waarschuwingen en de walkietalkie alleen als het veilig is, of laat een passagier het doen.",
+            "Waarschuwingen en flitsergegevens kunnen fout of verouderd zijn. De verkeersborden en het verkeer om je heen gaan altijd voor."
+          ]
+        },
+        {
+          "heading": "Flitserwaarschuwingen en de wet",
+          "body": [
+            "Toegestaan in onder meer Nederland en België.",
+            "Niet toegestaan tijdens het rijden in Duitsland, Zwitserland, Cyprus en Noord-Macedonië. Not Stock zet flitserwaarschuwingen en flitsermarkeringen automatisch uit als hij merkt dat je in een van deze landen bent.",
+            "Frankrijk: exacte flitserlocaties mogen niet worden getoond. Not Stock toont daar in plaats daarvan waarschuwingen voor \"gevarenzones\".",
+            "Regels veranderen. Je bent zelf verantwoordelijk voor het volgen van de wet waar je rijdt."
+          ]
+        },
+        {
+          "heading": "Pech en noodgevallen",
+          "body": [
+            "Bel bij nood 112. Het SOS-scherm helpt je pechhulpdiensten te bereiken, maar is geen hulpdienst."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "licences",
+      "title": "Databronnen en licenties",
+      "summary": "Open data en software die Not Stock gebruikt.",
+      "sections": [
+        {
+          "heading": "Kaartgegevens",
+          "body": [
+            "Locaties van flitspalen, zoeksuggesties en routes: © OpenStreetMap-bijdragers, beschikbaar onder de Open Database License (ODbL), openstreetmap.org/copyright.",
+            "Zoeken en routeplanning door Stadia Maps (© Stadia Maps, © OpenMapTiles, © OpenStreetMap-bijdragers), met Photon van komoot, Valhalla (FOSSGIS) en OSRM als reserve. Kaarten van Apple. Tankstations: © OpenStreetMap-bijdragers.",
+            "Wegafsluitingen: open data van NDW (opendata.ndw.nu). Landelijke gemiddelde brandstofprijzen: CBS, Centraal Bureau voor de Statistiek (CC BY 4.0).",
+            "Voertuiggegevens: open data van de RDW (opendata.rdw.nl)."
+          ]
+        },
+        {
+          "heading": "Software",
+          "body": [
+            "Not Stock is gebouwd met Expo en React Native en andere opensourcesoftware onder hun eigen licenties (MIT, Apache 2.0 en andere)."
           ]
         }
       ]
