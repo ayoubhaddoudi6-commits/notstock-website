@@ -13,8 +13,8 @@
     "addressNl": "Sint Petrusstraat 33, 6136 XM Sittard, Nederland",
     "countryNl": "Nederland"
   },
-  "updated": "5 December 2026",
-  "updated_nl": "5 december 2026",
+  "updated": "6 December 2026",
+  "updated_nl": "6 december 2026",
   "version": "2026-12-05.1",
   "docs": [
     {
@@ -27,7 +27,7 @@
           "body": [
             "Not Stock (previously called GoFast) is run by Ayoub Haddoudi, trading as Plata services, Sint Petrusstraat 33, 6136 XM Sittard, the Netherlands (KvK 97239895). Email: support@notstock.app. We are the \"controller\" of your personal data under the EU General Data Protection Regulation (GDPR).",
             "Questions or requests about your data: privacy@notstock.app. We answer within one month.",
-            "Last updated: 5 December 2026."
+            "Last updated: 6 December 2026."
           ]
         },
         {
@@ -43,9 +43,9 @@
           "body": [
             "Account: your email address and password (the password is stored encrypted by our hosting provider; we can't see it). If you sign in with Apple or Google instead, we receive from them only your name, your email address (with Apple you can choose to hide it: we then get a private relay address that forwards to you) and a random account ID; we never get your Apple or Google password, and we don't get your contacts or other data. Needed to give you an account (contract).",
             "Profile (optional): display name, photo, city, your build, bio, Instagram / TikTok / YouTube handles, account type and privacy choices. Used to show your profile to the people you allow (contract).",
-            "Drive mode (background location): after you open Not Stock it stays ready in the background for up to 15 minutes, and while you drive it keeps using your location in the background to warn you, also when another app is open or the screen is locked. It stops 15 minutes after you park or when you switch it off. With Pro auto-start (optional, needs \"Always\" location access) Not Stock also starts by itself when the phone moves faster than 15 km/h, and between drives it only remembers a 200 m area around where you stopped, on your phone, to wake up when you leave. This location use happens on your phone: it is not sent to or stored by Not Stock, except to download the reports and cameras around you (we receive the area you ask for, not who you are). You can switch it off in Menu → Drive mode or in your phone's settings. Legal basis: your consent.",
+            "Drive mode (background location): after you open Not Stock it stays ready in the background for up to 5 minutes, and while you drive it keeps using your location in the background to warn you, also when another app is open or the screen is locked. It stops 10 minutes after you park or when you switch it off, and tells you when it stops by itself. With Pro auto-start (optional, needs \"Always\" location access) Not Stock also starts by itself when the phone moves faster than 15 km/h, and between drives it only remembers a 200 m area around where you stopped, on your phone, to wake up when you leave. This location use happens on your phone: it is not sent to or stored by Not Stock, except to download the reports and cameras around you (we receive the area you ask for, not who you are). You can switch it off in Menu → Drive mode or in your phone's settings. Legal basis: your consent.",
             "Location: used on your phone for the map, navigation and warnings. It is only sent to us when you: report something (the report's location), write in Game chat (rounded to about 1 km), turn on \"Show me on the map\" (your position: your friends see it exactly, other drivers rounded to about 30 m; kept for 1 day), join someone's drive or let someone join yours (see \"Riding together\"), share your live location in a drive session (only with that session), or list a car for sale (the city or a rough area). Your parking spot stays on your phone. Legal basis: your consent (phone permission and these switches) and the contract.",
-            "Your content: posts, photos, comments, likes, chat messages, voice messages, hazard reports and votes, cars in your garage (including the number plate, mods and service history), listings and offers, community posts and car meets. Used to provide those features (contract).",
+            "Your content: posts, photos, comments, likes, chat messages, voice messages, hazard reports and votes, fixed cameras and section controls you add to the map (and your votes on them), cars in your garage (including the number plate, mods and service history), listings and offers, community posts and car meets. Used to provide those features (contract).",
             "Private chats: the messages you send and receive (text or a location you choose to share), when they were sent and opened, who saved them, your chat settings (who may message you, friend requests on or off) and your friends list. Used to deliver your chats (contract). We don't read your chats. A moderator only sees a message when someone reports it: the report contains a copy of that one message (legitimate interest: safety).",
             "Saved: the posts, cars for sale, community posts and car meets you save, when you saved them, and for cars the price at that moment (to show price changes). Only you can see your saves; the person who posted it is never told who saved it. Used to provide the feature (contract).",
             "Fuel prices you share: the station, fuel, price and time (shown to everyone without your name). Used to show the cheapest station (contract).",
@@ -94,13 +94,13 @@
           "heading": "How long we keep it",
           "body": [
             "Private chat messages: deleted 24 hours after they are sent (removed within the following hour), unless you or the other person saved them; saved messages stay until both of you unsave them, either of you clears the chat for yourself, or an account is deleted. A reported message is kept until the report is handled (max 1 year). Shared fuel prices: 90 days.",
-            "Your position on the map: 1 day. Who rode together in a car: 2 days. Game chat: 2 days. Voice messages: 7 days. Hazard reports: until they expire plus 7 days. Party chat and session pins: 30 days. The private link between you and a hazard report (used only to stop spam, never shown): 30 days. Content reports that have been handled: 1 year.",
+            "Your position on the map: 1 day. Who rode together in a car: 2 days. Game chat: 2 days. Voice messages: 7 days. Hazard reports: until they expire plus 7 days. Party chat and session pins: 30 days. The private link between you and a hazard report (used only to stop spam, never shown): 30 days. Fixed cameras and section controls you add: until other drivers vote them gone or you remove them (who added them is never shown). Content reports that have been handled: 1 year.",
             "Your profile, garage, posts, listings and other content: until you delete them or your account.",
             "Saved items: until you remove them or delete your account. If the original is deleted or made private, it no longer shows in your Saved.",
             "Blue-check requests (username, stated followers, code, result): as long as your account exists, so we can see who was verified and why.",
             "Community join requests and your answers: until an admin decides, then 30 days. Community invites: 30 days. Community bans and mutes: until they end, plus 30 days (permanent bans until lifted). The community moderation log: 1 year. Counters used to stop spam (how often you posted, commented, voted, joined or invited): 2 days.",
             "Your subscription status, free months and OG badge: as long as your account exists. Apple keeps the payment records itself; we don't receive card details.",
-            "When you delete your account, everything linked to it is erased right away, including your photos. Copies in our hosting provider's backups disappear within 30 days. Hazard reports you made stay on the map without your name until they expire, and communities you started are handed to another member."
+            "When you delete your account, everything linked to it is erased right away, including your photos. Copies in our hosting provider's backups disappear within 30 days. Hazard reports you made stay on the map without your name until they expire, cameras and section controls you added stay on the map without your name, and communities you started are handed to another member."
           ]
         },
         {
@@ -146,7 +146,7 @@
           "heading": "About these terms",
           "body": [
             "These terms are an agreement between you and Ayoub Haddoudi, trading as Plata services, who runs the Not Stock app (previously called GoFast). By creating an account you accept them. Dutch law applies; the courts of the Netherlands have jurisdiction, but if you are a consumer you keep the protection of the law where you live.",
-            "Last updated: 5 December 2026."
+            "Last updated: 6 December 2026."
           ]
         },
         {
@@ -473,7 +473,7 @@
           "body": [
             "Not Stock (eerder GoFast) wordt gerund door Ayoub Haddoudi, handelend onder de naam Plata services, Sint Petrusstraat 33, 6136 XM Sittard, Nederland (KvK 97239895). E-mail: support@notstock.app. Wij zijn de \"verwerkingsverantwoordelijke\" voor je persoonsgegevens volgens de Algemene verordening gegevensbescherming (AVG).",
             "Vragen of verzoeken over je gegevens: privacy@notstock.app. We antwoorden binnen een maand.",
-            "Laatst bijgewerkt: 5 december 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
+            "Laatst bijgewerkt: 6 december 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
           ]
         },
         {
@@ -489,9 +489,9 @@
           "body": [
             "Account: je e-mailadres en wachtwoord (het wachtwoord wordt versleuteld opgeslagen door onze hostingpartij; wij kunnen het niet zien). Log je in met Apple of Google, dan krijgen we van hen alleen je naam, je e-mailadres (bij Apple kun je het verbergen: we krijgen dan een privé-doorstuuradres) en een willekeurig account-ID; we krijgen nooit je Apple- of Google-wachtwoord, en ook niet je contacten of andere gegevens. Nodig om je een account te geven (overeenkomst).",
             "Profiel (optioneel): weergavenaam, foto, woonplaats, je build, bio, Instagram-/TikTok-/YouTube-namen, accounttype en privacykeuzes. Gebruikt om je profiel te tonen aan de mensen die jij toestaat (overeenkomst).",
-            "Rijmodus (locatie op de achtergrond): nadat je Not Stock opent, blijft hij tot 15 minuten paraat op de achtergrond, en tijdens het rijden gebruikt hij je locatie op de achtergrond om je te waarschuwen, ook als een andere app open is of het scherm vergrendeld is. Hij stopt 15 minuten na het parkeren of als je hem uitzet. Met automatisch starten (Pro, optioneel, heeft locatietoegang \"Altijd\" nodig) start Not Stock ook vanzelf als de telefoon sneller gaat dan 15 km/u, en tussen ritten onthoudt hij alleen een gebied van 200 m rond waar je stopte, op je telefoon, om wakker te worden als je vertrekt. Dit locatiegebruik gebeurt op je telefoon: het wordt niet naar Not Stock gestuurd of door ons bewaard, behalve om de meldingen en flitsers om je heen te downloaden (we ontvangen het gebied dat je opvraagt, niet wie je bent). Je kunt het uitzetten via Menu → Rijmodus of in de instellingen van je telefoon. Grondslag: je toestemming.",
+            "Rijmodus (locatie op de achtergrond): nadat je Not Stock opent, blijft hij tot 5 minuten paraat op de achtergrond, en tijdens het rijden gebruikt hij je locatie op de achtergrond om je te waarschuwen, ook als een andere app open is of het scherm vergrendeld is. Hij stopt 10 minuten na het parkeren of als je hem uitzet, en laat het je weten als hij vanzelf stopt. Met automatisch starten (Pro, optioneel, heeft locatietoegang \"Altijd\" nodig) start Not Stock ook vanzelf als de telefoon sneller gaat dan 15 km/u, en tussen ritten onthoudt hij alleen een gebied van 200 m rond waar je stopte, op je telefoon, om wakker te worden als je vertrekt. Dit locatiegebruik gebeurt op je telefoon: het wordt niet naar Not Stock gestuurd of door ons bewaard, behalve om de meldingen en flitsers om je heen te downloaden (we ontvangen het gebied dat je opvraagt, niet wie je bent). Je kunt het uitzetten via Menu → Rijmodus of in de instellingen van je telefoon. Grondslag: je toestemming.",
             "Locatie: gebruikt op je telefoon voor de kaart, navigatie en waarschuwingen. Hij wordt alleen naar ons gestuurd als je: iets meldt (de locatie van de melding), in de gamechat schrijft (afgerond op ongeveer 1 km), \"Toon mij op de kaart\" aanzet (je positie: je vrienden zien hem precies, andere bestuurders afgerond op ongeveer 30 m; 1 dag bewaard), bij iemands rit instapt of iemand bij jou laat instappen (zie \"Samen rijden\"), je live locatie deelt in een rijsessie (alleen met die sessie), of een auto te koop zet (de plaats of een globaal gebied). Je parkeerplek blijft op je telefoon. Grondslag: je toestemming (telefoontoestemming en deze schakelaars) en de overeenkomst.",
-            "Je inhoud: posts, foto's, reacties, likes, chatberichten, spraakberichten, gevarenmeldingen en stemmen, auto's in je garage (inclusief het kenteken, mods en onderhoudshistorie), advertenties en biedingen, communityposts en carmeets. Gebruikt om die functies te leveren (overeenkomst).",
+            "Je inhoud: posts, foto's, reacties, likes, chatberichten, spraakberichten, gevarenmeldingen en stemmen, flitspalen en trajectcontroles die je aan de kaart toevoegt (en je stemmen daarop), auto's in je garage (inclusief het kenteken, mods en onderhoudshistorie), advertenties en biedingen, communityposts en carmeets. Gebruikt om die functies te leveren (overeenkomst).",
             "Privéchats: de berichten die je verstuurt en ontvangt (tekst of een locatie die je zelf deelt), wanneer ze zijn verstuurd en geopend, wie ze heeft bewaard, je chatinstellingen (wie je berichten mag sturen, vriendschapsverzoeken aan of uit) en je vriendenlijst. Gebruikt om je chats af te leveren (overeenkomst). We lezen je chats niet. Een moderator ziet een bericht alleen als iemand het meldt: de melding bevat een kopie van dat ene bericht (gerechtvaardigd belang: veiligheid).",
             "Bewaard: de posts, te koop staande auto's, communityposts en carmeets die je bewaart, wanneer je ze bewaarde, en bij auto's de prijs op dat moment (om prijswijzigingen te tonen). Alleen jij ziet wat je bewaart; degene die het plaatste krijgt nooit te horen wie het bewaarde. Gebruikt om de functie te leveren (overeenkomst).",
             "Brandstofprijzen die je deelt: het tankstation, de brandstof, de prijs en de tijd (zonder je naam voor iedereen zichtbaar). Gebruikt om het goedkoopste tankstation te tonen (overeenkomst).",
@@ -540,13 +540,13 @@
           "heading": "Hoe lang we het bewaren",
           "body": [
             "Privéchatberichten: verwijderd 24 uur nadat ze zijn verstuurd (binnen het uur daarna weggehaald), tenzij jij of de ander ze heeft bewaard; bewaarde berichten blijven tot jullie ze allebei niet meer bewaren, een van jullie de chat voor zichzelf wist of een account wordt verwijderd. Een gemeld bericht bewaren we tot de melding is afgehandeld (max. 1 jaar). Gedeelde brandstofprijzen: 90 dagen.",
-            "Je positie op de kaart: 1 dag. Wie samen in een auto reed: 2 dagen. Gamechat: 2 dagen. Spraakberichten: 7 dagen. Gevarenmeldingen: tot ze verlopen plus 7 dagen. Partychat en sessiepins: 30 dagen. De privékoppeling tussen jou en een gevarenmelding (alleen gebruikt om spam te stoppen, nooit getoond): 30 dagen. Afgehandelde meldingen van inhoud: 1 jaar.",
+            "Je positie op de kaart: 1 dag. Wie samen in een auto reed: 2 dagen. Gamechat: 2 dagen. Spraakberichten: 7 dagen. Gevarenmeldingen: tot ze verlopen plus 7 dagen. Partychat en sessiepins: 30 dagen. De privékoppeling tussen jou en een gevarenmelding (alleen gebruikt om spam te stoppen, nooit getoond): 30 dagen. Flitspalen en trajectcontroles die je toevoegt: tot andere bestuurders ze weg stemmen of jij ze verwijdert (wie ze toevoegde, wordt nooit getoond). Afgehandelde meldingen van inhoud: 1 jaar.",
             "Je profiel, garage, posts, advertenties en andere inhoud: tot je ze of je account verwijdert.",
             "Bewaarde items: tot je ze weghaalt of je account verwijdert. Wordt het origineel verwijderd of privé gemaakt, dan staat het niet meer in je Bewaard.",
             "Aanvragen voor het blauwe vinkje (gebruikersnaam, opgegeven volgers, code, uitkomst): zolang je account bestaat, zodat we kunnen zien wie is geverifieerd en waarom.",
             "Lidmaatschapsverzoeken voor communities en je antwoorden: tot een beheerder beslist, daarna 30 dagen. Community-uitnodigingen: 30 dagen. Bans en dempingen in communities: tot ze aflopen, plus 30 dagen (permanente bans tot ze worden opgeheven). Het moderatielogboek van een community: 1 jaar. Tellers om spam te stoppen (hoe vaak je postte, reageerde, stemde, lid werd of uitnodigde): 2 dagen.",
             "Je abonnementsstatus, gratis maanden en OG-badge: zolang je account bestaat. Apple bewaart de betaalgegevens zelf; wij ontvangen geen kaartgegevens.",
-            "Als je je account verwijdert, wordt alles wat eraan gekoppeld is meteen gewist, inclusief je foto's. Kopieën in de back-ups van onze hostingpartij verdwijnen binnen 30 dagen. Gevarenmeldingen die je deed, blijven zonder je naam op de kaart tot ze verlopen, en communities die je bent begonnen, gaan over naar een ander lid."
+            "Als je je account verwijdert, wordt alles wat eraan gekoppeld is meteen gewist, inclusief je foto's. Kopieën in de back-ups van onze hostingpartij verdwijnen binnen 30 dagen. Gevarenmeldingen die je deed, blijven zonder je naam op de kaart tot ze verlopen, flitsers en trajectcontroles die je toevoegde, blijven zonder je naam op de kaart, en communities die je bent begonnen, gaan over naar een ander lid."
           ]
         },
         {
@@ -592,7 +592,7 @@
           "heading": "Over deze voorwaarden",
           "body": [
             "Deze voorwaarden zijn een overeenkomst tussen jou en Ayoub Haddoudi, handelend onder de naam Plata services, die de Not Stock-app runt (eerder GoFast). Door een account te maken ga je ermee akkoord. Het Nederlands recht is van toepassing; de rechter in Nederland is bevoegd, maar als consument houd je de bescherming van het recht van het land waar je woont.",
-            "Laatst bijgewerkt: 5 december 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
+            "Laatst bijgewerkt: 6 december 2026. Deze tekst staat ook in het Engels in de app en op notstock.app."
           ]
         },
         {
