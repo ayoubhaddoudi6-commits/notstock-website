@@ -218,7 +218,7 @@ ${
       <div class="name">Pro</div>
       <div class="price">€4.99 <small>/ month</small></div>
       <div class="note" style="margin-top:0">or €39.99 / year</div>
-      <ul><li>Up to 3 cars for sale with 30 photos each</li><li>Unlimited garage with the full maintenance plan</li><li>Auto-start, police heat and a 30 km radio range</li><li>Performance meter for 100–200 and ¼ mile</li><li>AI features, app colours and the Pro crown</li></ul>
+      <ul><li>Up to 3 cars for sale with 30 photos each</li><li>Unlimited garage with the full maintenance plan</li><li>Auto-start, police heat and a 30 km radio range</li><li>Performance meter for 100–200 and ¼ mile</li><li>AI features (18+), app colours and the Pro crown</li></ul>
     </div>
   </div>
   <p class="note">Prices include VAT. Subscriptions are handled by Apple and can be cancelled any time. <a href="./subscriptions/">Subscription terms</a>.</p>
