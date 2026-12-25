@@ -75,9 +75,10 @@ h1 .o { color: var(--orange); }
 .btn:hover { text-decoration: none; filter: brightness(1.08); }
 .btn-primary { background: linear-gradient(135deg, var(--orange-2), var(--orange)); box-shadow: 0 10px 30px rgba(255, 90, 31, 0.28); }
 .btn-ghost { border-color: var(--border); background: var(--surface); }
-.btn-soon { background: #fff; color: #000; cursor: default; }
-.btn-soon small { display: block; font-size: 11px; font-weight: 600; line-height: 1; opacity: 0.7; }
-.btn-soon span { line-height: 1.1; }
+.btn-store { background: #fff; color: #000; }
+.btn-store:hover { background: #f1f1f1; }
+.btn-store small { display: block; font-size: 11px; font-weight: 600; line-height: 1; opacity: 0.7; }
+.btn-store span { line-height: 1.1; }
 .hero-art { order: 2; }
 .hero-art img { width: 100%; height: auto; aspect-ratio: 1064 / 632; filter: drop-shadow(0 30px 60px rgba(255, 90, 31, 0.25)); }
 
