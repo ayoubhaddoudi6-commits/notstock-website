@@ -1,0 +1,58 @@
+# Uptime check for Not Stock. Every 15 minutes GitHub checks that the app's server and the website answer.
+# If something is still down after 3 tries, this run fails and GitHub emails the repo owner.
+# Lives in this public repo because GitHub Actions minutes are free here.
+# Note: GitHub pauses scheduled checks in a repo with no activity for 60 days (it emails a warning first).
+name: Uptime check
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      API: https://wgdzrtyixdsjpabidary.supabase.co
+      # The app's public (publishable) key. It is meant to be public: it's inside the app too. Row-level security protects the data.
+      KEY: sb_publishable_avBSsa1F0EqWe2-H6QFAqA_smBmorS3
+    steps:
+      - name: Check the app server and the website
+        run: |
+          set -u
+          failed=""
+          # check NAME EXPECTED_CODES CURL_ARGS...  (tries 3 times, 20 s apart, before calling it down)
+          check() {
+            name="$1"; expected="$2"; shift 2
+            for attempt in 1 2 3; do
+              start=$(date +%s%N)
+              code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$@" || echo 000)
+              ms=$(( ($(date +%s%N) - start) / 1000000 ))
+              case " $expected " in
+                *" $code "*) echo "OK    $name ($code, ${ms} ms)"; echo "| $name | ok | $code | ${ms} ms |" >> "$GITHUB_STEP_SUMMARY"; return 0 ;;
+              esac
+              echo "try $attempt: $name answered $code"
+              [ "$attempt" -lt 3 ] && sleep 20
+            done
+            echo "DOWN  $name (last answer: $code)"
+            echo "| $name | **DOWN** | $code | |" >> "$GITHUB_STEP_SUMMARY"
+            failed="$failed $name"
+          }
+          echo "| Check | Status | Code | Time |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|---|---|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          check "Database API"   "200"     -H "apikey: $KEY" "$API/rest/v1/app_flags?select=key&limit=1"
+          check "Login service"  "200"     -H "apikey: $KEY" "$API/auth/v1/health"
+          check "Server functions" "200 204" -X OPTIONS -H "apikey: $KEY" -H "Origin: https://notstock.app" -H "Access-Control-Request-Method: POST" "$API/functions/v1/fuel"
+          check "Photo storage"  "200"     -H "apikey: $KEY" "$API/storage/v1/version"
+          check "Website"        "200"     -L "https://notstock.app/"
+          if [ -n "$failed" ]; then
+            echo "::error title=Not Stock is down::Not answering:$failed"
+            exit 1
+          fi
