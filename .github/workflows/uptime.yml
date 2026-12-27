@@ -1,5 +1,7 @@
 # Uptime check for Not Stock. Every 15 minutes GitHub checks that the app's server and the website answer.
 # If something is still down after 3 tries, this run fails and GitHub emails the repo owner.
+# Every 6 hours it also runs the automated self-test of the server rules (who can see and change what, spam limits,
+# uploads, privacy promises): any failing test fails the run, and GitHub emails.
 # Lives in this public repo because GitHub Actions minutes are free here.
 # Note: GitHub pauses scheduled checks in a repo with no activity for 60 days (it emails a warning first).
 name: Uptime check
@@ -7,6 +9,7 @@ name: Uptime check
 on:
   schedule:
     - cron: '*/15 * * * *'
+    - cron: '20 */6 * * *'
   workflow_dispatch:
 
 permissions: {}
@@ -54,5 +57,25 @@ jobs:
           check "Website"        "200"     -L "https://notstock.app/"
           if [ -n "$failed" ]; then
             echo "::error title=Not Stock is down::Not answering:$failed"
+            exit 1
+          fi
+
+  selftest:
+    # Every 6 hours, and when started by hand.
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '20 */6 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Run the server self-test
+        run: |
+          set -u
+          body=$(curl -s --max-time 60 -w '\n%{http_code}' -X POST "https://wgdzrtyixdsjpabidary.supabase.co/functions/v1/selftest" || printf '\n000')
+          code=$(printf '%s' "$body" | tail -n1)
+          result=$(printf '%s' "$body" | sed '$d')
+          echo "Answer ($code): $result"
+          echo "### Server self-test" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"; echo "$result" >> "$GITHUB_STEP_SUMMARY"; echo '```' >> "$GITHUB_STEP_SUMMARY"
+          if [ "$code" != "200" ]; then
+            echo "::error title=Not Stock self-test failed::$result"
             exit 1
           fi
