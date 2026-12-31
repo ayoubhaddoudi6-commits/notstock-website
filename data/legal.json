@@ -98,6 +98,7 @@
           "heading": "How long we keep it",
           "body": [
             "Private chat messages: deleted 24 hours after they are sent (removed within the following hour), unless you or the other person saved them; saved messages stay until both of you unsave them, either of you clears the chat for yourself, or an account is deleted. A reported message is kept until the report is handled (max 1 year). Shared fuel prices: 90 days.",
+            "Typing in a private chat: while you type, the other person sees \"typing…\". That signal goes through our server to them only and isn't kept: no text, only that you're typing.",
             "Your position on the map: 1 day. Who rode together in a car: 2 days. Game chat: 6 hours. Voice messages: 7 days. Hazard reports: until they expire plus 7 days. Parties with their chat and pins: 7 days after the party ends (a party lasts 48 hours at most). The private link between you and a hazard report (used only to stop spam, never shown): 30 days. Fixed cameras and section controls you add: until other drivers vote them gone or you remove them (who added them is never shown). Content reports that have been handled, with the copy of a reported chat message: 1 year. Error reports from the app: 30 days.",
             "Your profile, garage, posts, listings and other content: until you delete them or your account.",
             "Saved items: until you remove them or delete your account. If the original is deleted or made private, it no longer shows in your Saved.",
@@ -550,6 +551,7 @@
           "heading": "Hoe lang we het bewaren",
           "body": [
             "Privéchatberichten: verwijderd 24 uur nadat ze zijn verstuurd (binnen het uur daarna weggehaald), tenzij jij of de ander ze heeft bewaard; bewaarde berichten blijven tot jullie ze allebei niet meer bewaren, een van jullie de chat voor zichzelf wist of een account wordt verwijderd. Een gemeld bericht bewaren we tot de melding is afgehandeld (max. 1 jaar). Gedeelde brandstofprijzen: 90 dagen.",
+            "Typen in een privéchat: terwijl je typt, ziet de ander \"typt…\". Dat signaal gaat via onze server alleen naar die persoon en wordt niet bewaard: geen tekst, alleen dat je typt.",
             "Je positie op de kaart: 1 dag. Wie samen in een auto reed: 2 dagen. Gamechat: 6 uur. Spraakberichten: 7 dagen. Gevarenmeldingen: tot ze verlopen plus 7 dagen. Party's met hun chat en pins: 7 dagen nadat de party is gestopt (een party duurt maximaal 48 uur). De privékoppeling tussen jou en een gevarenmelding (alleen gebruikt om spam te stoppen, nooit getoond): 30 dagen. Flitspalen en trajectcontroles die je toevoegt: tot andere bestuurders ze weg stemmen of jij ze verwijdert (wie ze toevoegde, wordt nooit getoond). Afgehandelde meldingen van inhoud, met de kopie van een gemeld chatbericht: 1 jaar. Foutmeldingen van de app: 30 dagen.",
             "Je profiel, garage, posts, advertenties en andere inhoud: tot je ze of je account verwijdert.",
             "Bewaarde items: tot je ze weghaalt of je account verwijdert. Wordt het origineel verwijderd of privé gemaakt, dan staat het niet meer in je Bewaard.",
